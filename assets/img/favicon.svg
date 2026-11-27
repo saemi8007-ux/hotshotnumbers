@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="HotshotNumbers">
+  <rect width="64" height="64" rx="14" fill="#0e1116"/>
+  <path d="M12 42h6l3-13h14l3 9h4.5a3.5 3.5 0 0 1 3.5 3.5V45h-4" fill="none" stroke="#f2a007" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M27 37.5h9" stroke="#f2a007" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="23" cy="45" r="3.6" fill="#f2a007"/>
+  <circle cx="41" cy="45" r="3.6" fill="#f2a007"/>
+</svg>

@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-ads="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Deadhead Miles Destroy Your Load Rate (With the Math) | HotshotNumbers</title>
+<meta name="description" content="Empty miles are paid by you, not the broker. See the real cost of deadhead on a hotshot load, the distance where a $2.30 rate stops paying, and how to price the whole trip.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/hotshotnumbers/guides/deadhead-miles-load-rate.html">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#0e1116">
+<meta property="og:site_name" content="HotshotNumbers">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How Deadhead Miles Destroy Your Load Rate (With the Math) | HotshotNumbers">
+<meta property="og:description" content="Empty miles are paid by you, not the broker. See the real cost of deadhead on a hotshot load, the distance where a $2.30 rate stops paying, and how to price the whole trip.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/hotshotnumbers/guides/deadhead-miles-load-rate.html">
+<meta property="og:image" content="https://saemi8007-ux.github.io/hotshotnumbers/assets/img/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How Deadhead Miles Destroy Your Load Rate (With the Math) | HotshotNumbers">
+<meta name="twitter:description" content="Empty miles are paid by you, not the broker. See the real cost of deadhead on a hotshot load, the distance where a $2.30 rate stops paying, and how to price the whole trip.">
+<meta name="twitter:image" content="https://saemi8007-ux.github.io/hotshotnumbers/assets/img/og-card.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/css/style.css" as="style">
+<link rel="stylesheet" href="../assets/css/style.css">
+<!-- AdSense loader: after approval, set adsense.enabled=true and adsense.client in config.json, then rebuild.
+     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script>
+/* Brand + site settings, generated from config.json at build time. */
+</script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/calc-core.js" defer></script>
+<script src="../assets/js/ui.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "HotshotNumbers",
+  "url": "https://saemi8007-ux.github.io/hotshotnumbers/",
+  "description": "Real numbers for hotshot trucking. Free hotshot trucking calculators for cost per mile, load profit, startup break-even, fuel surcharge, deadhead and weekly take-home pay.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HotshotNumbers",
+    "url": "https://saemi8007-ux.github.io/hotshotnumbers/",
+    "email": "contact@hotshotnumbers.com"
+  }
+}
+</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../index.html" aria-label="HotshotNumbers home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32" role="presentation">
+          <rect x="1" y="1" width="30" height="30" rx="8" fill="#0e1116"/>
+          <path d="M6 20.5h3.2l1.6-6.2h7.4l1.2 4.1h2.1a2.1 2.1 0 0 1 2.1 2.1v1.4h-1.9" fill="none" stroke="#f2a007" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14.2 18.6h4.6" stroke="#f2a007" stroke-width="1.9" stroke-linecap="round"/>
+          <circle cx="11" cy="21.9" r="1.8" fill="#f2a007"/>
+          <circle cx="20.6" cy="21.9" r="1.8" fill="#f2a007"/>
+        </svg>
+      </span>
+      <span class="brand__word">Hotshot<span class="brand__accent">Numbers</span></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="nav-toggle__text">Menu</span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../calculators/index.html">Calculators</a>
+      <a href="../guides/index.html" class="is-active" aria-current="page">Guides</a>
+      <a href="../resources/glossary.html">Glossary</a>
+      <a href="../about.html">About</a>
+    </nav>
+
+    <a class="btn btn--sm site-header__cta" href="../calculators/cost-per-mile.html">Cost per mile</a>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap page-head">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../guides/index.html">Guides</a></li>
+        <li aria-current="page">Deadhead and load rate</li>
+      </ol>
+    </nav>
+    <div class="layout-article">
+      <article class="prose">
+        <h1>How deadhead miles destroy your load rate</h1>
+        <div class="article-meta">
+          <span>Updated 2026-11-27</span>
+          <span>Worked at $5.70 diesel and 2026 hotshot costs</span>
+          <span>7 min read</span>
+        </div>
+        <p class="lede">The broker quotes a loaded mile. You pay for every mile. A load that pays $2.30 a mile can be a losing run before you ever hook up the trailer — and the difference is entirely in the distance between where you are and where the freight is.</p>
+
+        <h2 id="why">Why the posted rate is not your rate</h2>
+        <p>Rate confirmations price the loaded portion of the trip, because that is the part the shipper is buying. Everything else — the 40 miles to the shipper, the 180 miles to reposition for tomorrow's load, the hour waiting in a dock queue — is your cost of doing business. When you divide revenue by total miles instead of loaded miles, the number that looked like $2.30 becomes something else entirely.</p>
+
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Deadhead</th><th class="num">Total miles</th><th class="num">Effective rate</th><th class="num">Net profit</th><th class="num">Net per total mile</th></tr></thead>
+            <tbody>
+              <tr><td>0 mi</td><td class="num">450</td><td class="num">$2.30</td><td class="num">$473</td><td class="num">$1.05</td></tr>
+              <tr><td>50 mi</td><td class="num">500</td><td class="num">$2.07</td><td class="num">$421</td><td class="num">$0.84</td></tr>
+              <tr><td>100 mi</td><td class="num">550</td><td class="num">$1.88</td><td class="num">$369</td><td class="num">$0.67</td></tr>
+              <tr><td>200 mi</td><td class="num">650</td><td class="num">$1.59</td><td class="num">$266</td><td class="num">$0.41</td></tr>
+              <tr><td>300 mi</td><td class="num">750</td><td class="num">$1.38</td><td class="num">$162</td><td class="num">$0.22</td></tr>
+              <tr><td>450 mi</td><td class="num">900</td><td class="num">$1.15</td><td class="num">$7</td><td class="num">$0.01</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small muted">450 loaded miles at $2.30, $5.70 diesel, 9.5 mpg loaded, 12.5 mpg empty, $0.17/mi wear, $0.41/mi fixed cost, 3% factoring.</p>
+
+        <p>The rate never changed. At 450 empty miles, nine hours of driving returns $7 — less than the coffee and the scale ticket. That is the trap: the further the load is from you, the more the "great rate" is actually a subsidy you are paying to the broker.</p>
+
+        <h2 id="cost">What one empty mile actually costs</h2>
+        <p>Empty, the truck is lighter and burns less fuel, which makes deadhead feel cheaper than it is. At 12.5 mpg and $5.70 diesel, fuel alone is about $0.46 a mile. Add $0.17 of wear and $0.41 of fixed cost that runs whether the wheels turn or not, and every empty mile lands near <strong>$1.04</strong> — before the factoring fee on the revenue you have not earned yet.</p>
+        <div class="callout callout--warn">
+          <span class="callout__title">The number most drivers miss</span>
+          <p>A 150-mile deadhead costs about $156 in cash and wear. On a 450-mile, $1,035 load that is 15% of gross gone before fuel for the loaded leg. If the broker's "total trip" offer does not include it, you are paying it.</p>
+        </div>
+
+        <h2 id="time">Deadhead costs time, and time is the scarce input</h2>
+        <p>Driving empty counts against your 11-hour driving limit and your 14-hour window. A 3-hour reposition can be the difference between one load today and two. If you run 5 days a week at roughly $470 net per good load, losing one load a week to positioning is about $2,000 a month in opportunity cost — far more than the fuel.</p>
+        <p>That is why the decision is not "is this load profitable?" but "is this the best use of the next 14 hours?" A thin load 250 miles away usually loses to a decent load 20 miles away, even at a lower rate.</p>
+
+        <div class="ad-slot ad-slot--in-article" data-ad="in-article" role="complementary" aria-label="Advertisement">
+  <span class="ad-slot__label">Advertisement</span>
+  <!-- Paste the AdSense unit for "in-article" here -->
+</div>
+
+        <h2 id="rules">Four rules that keep deadhead from eating the margin</h2>
+        <ol>
+          <li><strong>Price the whole trip.</strong> Convert every offer to net dollars and net per total mile before you decide. The <a href="../calculators/cost-per-mile.html">cost per mile calculator</a> does this including factoring and fixed costs.</li>
+          <li><strong>Set a deadhead ceiling by rate.</strong> At $2.30 loaded and the costs above, the load above breaks even around 455 empty miles. That is the absolute ceiling, not a target. Most operators should refuse anything over a third of the loaded distance.</li>
+          <li><strong>Keep a net-per-total-mile floor.</strong> Many one-truck hotshots use $0.55–$0.75. If the trip cannot clear it, the answer is no, regardless of what the rate per loaded mile says.</li>
+          <li><strong>Count the reload.</strong> A long deadhead into a lane with no outbound freight is a one-way ticket to a second long deadhead. Ask what pays out of the delivery market before you commit.</li>
+        </ol>
+
+        <h2 id="negotiate">How to get paid for it</h2>
+        <ul>
+          <li><strong>Quote a total trip price, not a per-mile rate.</strong> "$1,150 all-in for 450 loaded" is harder to argue with than "$2.55 a mile," because it names the number you need.</li>
+          <li><strong>Ask for a repositioning fee on urgent loads.</strong> Brokers with a hot load and a narrow pickup window will often add $100–$250 rather than lose the truck.</li>
+          <li><strong>Use the break-even number in the conversation.</strong> "I'm 200 miles out; at that distance this needs $1,240 to work" is a factual sentence, not a complaint.</li>
+          <li><strong>Walk away from the worst ones.</strong> The market has weeks where every posted load is 200 miles away. Running them at a loss to stay busy is how a truck stops being a business.</li>
+        </ul>
+
+        <div class="callout callout--calc">
+          <p><strong>See the exact distance where a load stops paying.</strong> The deadhead calculator scans empty miles and shows the break-even point, plus what a diesel swing does to it.</p>
+          <a class="btn btn--amber btn--sm" href="../calculators/fuel-surcharge-deadhead.html">Open the deadhead calculator</a>
+        </div>
+
+        <h2 id="track">Track your deadhead percentage like a business metric</h2>
+        <p>Deadhead percentage is total empty miles divided by total miles. Ten to fifteen percent is healthy for regional work; 20% or more means you are spending your week repositioning. Log it weekly from your ELD or odometer, not from memory. If it creeps up, the cause is usually one of three things: you are chasing rates instead of lanes, you are taking the first load on the board instead of the best one, or your home market has more trucks than freight.</p>
+        <p>Two fixes work more often than anything else: build relationships with two or three brokers who have consistent outbound freight from your area, and plan the week backwards from a reload instead of forwards from an empty truck.</p>
+
+        <div class="faq">
+          <h2>Deadhead questions</h2>
+          <details>
+            <summary>What is a good deadhead percentage?</summary>
+            <p>10–15% of total miles for regional hotshot work. Under 10% is excellent and usually means you are running dedicated lanes. Over 20% is a warning sign that the operating pattern, not the rate, is the problem.</p>
+          </details>
+          <details>
+            <summary>Is a $3.00 rate worth 200 miles of deadhead?</summary>
+            <p>Sometimes, but less often than it looks. At $3.00 on 300 loaded miles plus 200 empty, the effective rate is $1.80 — better than a $2.30 load with 150 empty miles, but only if the loaded leg is long enough to absorb the fixed cost. Run both through the calculator before deciding.</p>
+          </details>
+          <details>
+            <summary>Do brokers ever pay deadhead?</summary>
+            <p>On urgent loads, yes, usually as a flat trip fee rather than a per-mile line. It is more common when the shipper's pickup window is tight or the load has been on the board for a while. Ask; the answer is free.</p>
+          </details>
+          <details>
+            <summary>Should I deadhead home empty or take a cheap load?</summary>
+            <p>Compare the cheap load's net after its own deadhead to the cost of running home empty. A $1.20/mile load going your direction often beats a $1.85/mile load going the wrong way — and it keeps your hours productive.</p>
+          </details>
+          <details>
+            <summary>Does deadhead affect my fuel surcharge?</summary>
+            <p>Usually not: most surcharges are paid on loaded miles. That is exactly why an all-in rate with fuel baked in and no surcharge line deserves a closer look before you accept it.</p>
+          </details>
+        </div>
+
+        <h2 id="sources">Sources</h2>
+        <div class="sources">
+          <ol>
+            <li>U.S. EIA, <a href="https://www.eia.gov/petroleum/gasdiesel/" rel="nofollow noopener" target="_blank">Gasoline and Diesel Fuel Update</a>, week of Nov 23, 2026 ($5.695/gal).</li>
+            <li>FMCSA, <a href="https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations" rel="nofollow noopener" target="_blank">Summary of hours of service regulations</a> — 11-hour driving limit, 14-hour window.</li>
+            <li>Rate references: Lane Cost Index national hotshot average, Oct 2026 ($2.30/mi); FreightWaves (May 2026) $1.50–$2.00 typical, $3.00 urgent.</li>
+            <li>Cost assumptions: maintenance and tire reserves, fixed cost per mile from the <a href="../guides/true-cost-per-mile-dually-gooseneck.html">cost per mile guide</a>.</li>
+          </ol>
+        </div>
+        <p class="updated">Estimates only. Your truck, lane and market will move these numbers.</p>
+      </article>
+
+      <aside class="toc" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#why">The posted rate vs your rate</a></li>
+          <li><a href="#cost">Cost of an empty mile</a></li>
+          <li><a href="#time">The time cost</a></li>
+          <li><a href="#rules">Four rules</a></li>
+          <li><a href="#negotiate">Getting paid for it</a></li>
+          <li><a href="#track">Tracking deadhead %</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ol>
+        <div class="toc__cta">
+          <a class="btn btn--sm btn--block" href="../calculators/fuel-surcharge-deadhead.html">Deadhead calculator</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How Deadhead Miles Destroy Your Load Rate",
+    "dateModified": "2026-11-27",
+    "datePublished": "2026-11-27",
+    "author": { "@type": "Organization", "name": "HotshotNumbers" },
+    "publisher": { "@type": "Organization", "name": "HotshotNumbers" },
+    "mainEntityOfPage": "https://saemi8007-ux.github.io/hotshotnumbers/guides/deadhead-miles-load-rate.html"
+  }
+  </script>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div class="site-footer__brand">
+      <a class="brand brand--footer" href="../index.html">
+        <span class="brand__word">Hotshot<span class="brand__accent">Numbers</span></span>
+      </a>
+      <p>Free calculators and plain-English guides for one-ton hotshot operators, new authorities and owner-operators who want the real number behind a load.</p>
+      <p class="site-footer__contact"><a href="mailto:contact@hotshotnumbers.com">contact@hotshotnumbers.com</a></p>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Calculators</h2>
+      <ul>
+        <li><a href="../calculators/cost-per-mile.html">Cost per mile &amp; load profit</a></li>
+        <li><a href="../calculators/startup-breakeven.html">Non-CDL vs CDL startup</a></li>
+        <li><a href="../calculators/fuel-surcharge-deadhead.html">Fuel surcharge &amp; deadhead</a></li>
+        <li><a href="../calculators/weekly-take-home.html">Weekly net take-home</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Guides</h2>
+      <ul>
+        <li><a href="../guides/non-cdl-hotshot-weight-eld-rules.html">Weight &amp; ELD rules</a></li>
+        <li><a href="../guides/true-cost-per-mile-dually-gooseneck.html">True cost per mile</a></li>
+        <li><a href="../guides/deadhead-miles-load-rate.html">Deadhead &amp; load rate</a></li>
+        <li><a href="../guides/hotshot-insurance-cost.html">Insurance cost</a></li>
+        <li><a href="../guides/first-load-checklist.html">First-load checklist</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Site</h2>
+      <ul>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy.html">Privacy policy</a></li>
+        <li><a href="../terms.html">Terms of use</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap site-footer__legal">
+    <p class="disclaimer"><strong>Estimates, not advice.</strong> HotshotNumbers is an independent reference site. We are not a carrier, broker, factor, insurer or dispatcher. Figures are planning estimates built from published sources and the numbers you enter; your costs, rates and legal obligations can differ. Weight, licensing and hours-of-service rules are set by FMCSA, state agencies and the regulations cited on each page — confirm them for your rig, route and commodity, and talk to a qualified professional before making a legal, tax, insurance or business decision.</p>
+    <p class="copyright">&copy; 2026 HotshotNumbers. Rules and rates reviewed 2026-11-27.</p>
+  </div>
+</footer>
+<script>
+/* Progressive enhancement: mark that JS ran, for the no-JS notice on calculators. */
+document.documentElement.classList.add('js');
+</script>
+
+</body>
+</html>

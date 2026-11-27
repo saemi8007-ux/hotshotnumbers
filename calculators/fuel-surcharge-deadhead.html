@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en" data-ads="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fuel Surcharge & Deadhead Calculator for Hotshot Loads | HotshotNumbers</title>
+<meta name="description" content="See what fuel surcharge actually covers and how far you can deadhead before a load stops paying. Adjust rate, empty miles, MPG and diesel price to get effective and net RPM.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/hotshotnumbers/calculators/fuel-surcharge-deadhead.html">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#0e1116">
+<meta property="og:site_name" content="HotshotNumbers">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Fuel Surcharge & Deadhead Calculator for Hotshot Loads | HotshotNumbers">
+<meta property="og:description" content="See what fuel surcharge actually covers and how far you can deadhead before a load stops paying. Adjust rate, empty miles, MPG and diesel price to get effective and net RPM.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/hotshotnumbers/calculators/fuel-surcharge-deadhead.html">
+<meta property="og:image" content="https://saemi8007-ux.github.io/hotshotnumbers/assets/img/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Fuel Surcharge & Deadhead Calculator for Hotshot Loads | HotshotNumbers">
+<meta name="twitter:description" content="See what fuel surcharge actually covers and how far you can deadhead before a load stops paying. Adjust rate, empty miles, MPG and diesel price to get effective and net RPM.">
+<meta name="twitter:image" content="https://saemi8007-ux.github.io/hotshotnumbers/assets/img/og-card.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/css/style.css" as="style">
+<link rel="stylesheet" href="../assets/css/style.css">
+<!-- AdSense loader: after approval, set adsense.enabled=true and adsense.client in config.json, then rebuild.
+     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script>
+/* Brand + site settings, generated from config.json at build time. */
+</script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/calc-core.js" defer></script>
+<script src="../assets/js/ui.js" defer></script>
+<script src="../assets/js/calc-fuel-surcharge-deadhead.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "HotshotNumbers",
+  "url": "https://saemi8007-ux.github.io/hotshotnumbers/",
+  "description": "Real numbers for hotshot trucking. Free hotshot trucking calculators for cost per mile, load profit, startup break-even, fuel surcharge, deadhead and weekly take-home pay.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HotshotNumbers",
+    "url": "https://saemi8007-ux.github.io/hotshotnumbers/",
+    "email": "contact@hotshotnumbers.com"
+  }
+}
+</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../index.html" aria-label="HotshotNumbers home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32" role="presentation">
+          <rect x="1" y="1" width="30" height="30" rx="8" fill="#0e1116"/>
+          <path d="M6 20.5h3.2l1.6-6.2h7.4l1.2 4.1h2.1a2.1 2.1 0 0 1 2.1 2.1v1.4h-1.9" fill="none" stroke="#f2a007" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14.2 18.6h4.6" stroke="#f2a007" stroke-width="1.9" stroke-linecap="round"/>
+          <circle cx="11" cy="21.9" r="1.8" fill="#f2a007"/>
+          <circle cx="20.6" cy="21.9" r="1.8" fill="#f2a007"/>
+        </svg>
+      </span>
+      <span class="brand__word">Hotshot<span class="brand__accent">Numbers</span></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="nav-toggle__text">Menu</span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../calculators/index.html" class="is-active" aria-current="page">Calculators</a>
+      <a href="../guides/index.html">Guides</a>
+      <a href="../resources/glossary.html">Glossary</a>
+      <a href="../about.html">About</a>
+    </nav>
+
+    <a class="btn btn--sm site-header__cta" href="../calculators/cost-per-mile.html">Cost per mile</a>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap page-head">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../calculators/index.html">Calculators</a></li>
+        <li aria-current="page">Fuel surcharge &amp; deadhead</li>
+      </ol>
+    </nav>
+    <h1>Fuel surcharge and deadhead impact calculator</h1>
+    <p class="lede">A fuel surcharge is supposed to move with diesel. Deadhead miles move against you. This shows both at once: what the surcharge adds, what the empty run takes, and the exact number of deadhead miles where the load stops paying.</p>
+  </div>
+
+  <div class="wrap calc-layout">
+    <form class="panel" id="dh-form" novalidate>
+      <div class="panel__head">
+        <h2>The offer and the empty run</h2>
+        <p>Enter the posted rate and how far you have to run empty. Pre-filled with 2026 diesel and typical one-ton hotshot costs.</p>
+        <p class="no-js-note">This calculator needs JavaScript. Turn it on to see live results.</p>
+      </div>
+      <div class="panel__body">
+        <fieldset>
+          <legend>Load and rate</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="rate">Rate per loaded mile</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="rate" name="rate" type="number" min="0" step="0.05" value="2.30"></div>
+            </div>
+            <div class="field">
+              <label for="loadedMiles">Loaded miles</label>
+              <div class="input-wrap"><input id="loadedMiles" name="loadedMiles" type="number" min="0" step="1" value="450"><span class="unit">mi</span></div>
+            </div>
+            <div class="field">
+              <label for="deadheadMiles">Deadhead miles to pickup</label>
+              <div class="input-wrap"><input id="deadheadMiles" name="deadheadMiles" type="number" min="0" step="1" value="100"><span class="unit">mi</span></div>
+            </div>
+            <div class="field">
+              <label for="factoringPct">Factoring fee</label>
+              <div class="input-wrap"><input id="factoringPct" name="factoringPct" type="number" min="0" max="20" step="0.1" value="3"><span class="unit">%</span></div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Fuel and cost per mile</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="diesel">Diesel price</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="diesel" name="diesel" type="number" min="0" step="0.05" value="5.70"><span class="unit">/gal</span></div>
+            </div>
+            <div class="field">
+              <label for="mpgLoaded">MPG loaded</label>
+              <div class="input-wrap"><input id="mpgLoaded" name="mpgLoaded" type="number" min="1" max="30" step="0.1" value="9.5"><span class="unit">mpg</span></div>
+            </div>
+            <div class="field">
+              <label for="mpgEmpty">MPG empty</label>
+              <div class="input-wrap"><input id="mpgEmpty" name="mpgEmpty" type="number" min="1" max="30" step="0.1" value="12.5"><span class="unit">mpg</span></div>
+            </div>
+            <div class="field">
+              <label for="varPerMile">Maintenance + tires</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="varPerMile" name="varPerMile" type="number" min="0" step="0.01" value="0.17"><span class="unit">/mi</span></div>
+            </div>
+            <div class="field">
+              <label for="fixedCpm">Fixed cost per mile <span class="hint-inline">all miles</span></label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="fixedCpm" name="fixedCpm" type="number" min="0" step="0.01" value="0.41"><span class="unit">/mi</span></div>
+              <p class="hint">Monthly fixed ÷ planned miles. Get yours from the <a href="../calculators/cost-per-mile.html">CPM calculator</a>.</p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Fuel surcharge terms</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="fscPerMile">Surcharge offered</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="fscPerMile" name="fscPerMile" type="number" min="0" step="0.01" value="0.40"><span class="unit">/mi</span></div>
+            </div>
+            <div class="field">
+              <label for="fscBasis">Surcharge paid on</label>
+              <select id="fscBasis" name="fscBasis">
+                <option value="none">No surcharge on this load</option>
+                <option value="loaded" selected>Loaded miles only</option>
+                <option value="total">All miles, loaded + empty</option>
+              </select>
+            </div>
+            <div class="field field--wide">
+              <label class="check" for="payDeadhead"><input type="checkbox" id="payDeadhead" name="payDeadhead"> Broker also pays the deadhead miles</label>
+              <p class="hint">Most hotshot loads pay loaded miles only. Tick this if the rate confirmation covers the empty run.</p>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button class="btn btn--ghost btn--sm" type="reset">Reset to defaults</button>
+          <button class="btn btn--ghost btn--sm js-only" type="button" data-share="r:rate,lm:loadedMiles,dh:deadheadMiles,mpl:mpgLoaded,mpe:mpgEmpty,fuel:diesel,var:varPerMile,fixed:fixedCpm,fsc:fscPerMile" data-status="copyStatusDh">Copy link to my numbers</button>
+          <span class="copy-status" id="copyStatusDh"></span>
+        </div>
+      </div>
+    </form>
+
+    <div class="calc-layout__results">
+      <div class="results" aria-live="polite">
+        <div class="results__eyebrow"><span>After fuel and deadhead</span><span class="live">Live</span></div>
+        <div class="kpi-hero" id="dhHero">
+          <div class="kpi-hero__label">Net on this haul</div>
+          <div class="kpi-hero__value" id="dhNetValue">$0</div>
+          <div class="kpi-hero__meta" id="dhMeta"></div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi"><div class="kpi__label">Effective rate <small>/ total mi</small></div><div class="kpi__value" id="dhEffRpm">$0.000</div></div>
+          <div class="kpi"><div class="kpi__label">Net rate <small>/ total mi</small></div><div class="kpi__value" id="dhNetRpm">$0.000</div></div>
+          <div class="kpi"><div class="kpi__label">Fuel cost <small>/ total mi</small></div><div class="kpi__value" id="dhFuel">$0.000</div></div>
+          <div class="kpi"><div class="kpi__label">Surcharge collected</div><div class="kpi__value" id="dhFsc">$0</div></div>
+          <div class="kpi"><div class="kpi__label">Break-even deadhead</div><div class="kpi__value" id="dhMax">0 mi</div></div>
+          <div class="kpi"><div class="kpi__label">Empty share of miles</div><div class="kpi__value" id="dhDeadPct">0%</div></div>
+        </div>
+
+        <div class="verdict" id="dhVerdict">
+          <span class="verdict__icon" aria-hidden="true">
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="8"/><path d="M10 6v5M10 14h.01" stroke-linecap="round"/></svg>
+          </span>
+          <div><strong id="dhVerdictTitle">Waiting on numbers</strong><span id="dhVerdictText"></span></div>
+        </div>
+
+        <p class="results__sub" style="margin-top:16px;">Net profit at different deadhead distances</p>
+        <div id="dhChart"></div>
+
+        <table>
+          <thead><tr><th>Deadhead</th><th>Total mi</th><th>Revenue</th><th>Cost</th><th>Net</th><th>$/mi</th></tr></thead>
+          <tbody id="dhTableBody"></tbody>
+        </table>
+
+        <p class="results__sub" style="margin-top:18px;">If diesel moves, with the same load</p>
+        <table>
+          <thead><tr><th>Diesel</th><th>Price</th><th>Fuel cost</th><th>Net</th></tr></thead>
+          <tbody id="dhFuelBody"></tbody>
+        </table>
+        <p class="results__foot">Estimates only. Surcharge terms differ by broker: some peg to the DOE index, some pay a flat per-mile amount, some pay nothing on short hauls.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="prose prose--center">
+        <h2>Why deadhead miles break a good rate</h2>
+        <p>A rate is quoted on loaded miles. Every cost you carry — diesel, tires, maintenance, insurance, the truck payment — is paid on total miles. A 450-mile load with 100 empty miles is 550 miles of cost against 450 miles of revenue, and the gap is not small: at 2026 diesel prices, each empty mile costs roughly $0.60 in fuel alone before wear and fixed time.</p>
+        <p>Here is the same $2.30/mile load at different deadhead distances, using $5.70 diesel, 9.5 mpg loaded, 12.5 mpg empty, $0.17/mile wear and $0.41/mile fixed cost:</p>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Deadhead</th><th class="num">Total miles</th><th class="num">Effective rate</th><th class="num">Net</th><th class="num">Net per total mile</th></tr></thead>
+            <tbody>
+              <tr><td>0 mi</td><td class="num">450</td><td class="num">$2.30</td><td class="num">$473</td><td class="num">$1.05</td></tr>
+              <tr><td>50 mi</td><td class="num">500</td><td class="num">$2.07</td><td class="num">$421</td><td class="num">$0.84</td></tr>
+              <tr><td>100 mi</td><td class="num">550</td><td class="num">$1.88</td><td class="num">$369</td><td class="num">$0.67</td></tr>
+              <tr><td>200 mi</td><td class="num">650</td><td class="num">$1.59</td><td class="num">$266</td><td class="num">$0.41</td></tr>
+              <tr><td>300 mi</td><td class="num">750</td><td class="num">$1.38</td><td class="num">$162</td><td class="num">$0.22</td></tr>
+              <tr><td>450 mi</td><td class="num">900</td><td class="num">$1.15</td><td class="num">$7</td><td class="num">$0.01</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>At 450 empty miles the load is a charity run: nine hours of driving for $7. The posted rate never changed. That is why the only sane comparison between two loads is net dollars after all miles, not dollars per loaded mile.</p>
+
+        <div class="ad-slot ad-slot--in-article" data-ad="in-article" role="complementary" aria-label="Advertisement">
+  <span class="ad-slot__label">Advertisement</span>
+  <!-- Paste the AdSense unit for "in-article" here -->
+</div>
+
+        <h2>What a fuel surcharge does and does not cover</h2>
+        <p>A fuel surcharge is a per-mile payment tied to the cost of diesel, usually pegged to a published index with a base price baked into the linehaul rate. In practice, three versions show up on hotshot rate confirmations:</p>
+        <ul>
+          <li><strong>FSC on loaded miles only.</strong> Most common. It protects the loaded portion of the trip and leaves the empty run exposed.</li>
+          <li><strong>FSC on all miles.</strong> Better for you; less common on small loads.</li>
+          <li><strong>All-in rate with fuel baked in.</strong> The rate looks higher and there is no separate surcharge line. In a rising diesel market this quietly transfers fuel risk to you.</li>
+        </ul>
+        <p>At $5.70 diesel a one-ton dually burns about $0.60 of fuel per loaded mile. A $0.40/mile surcharge covers two-thirds of that if it is paid on loaded miles only, and less once you count the empty run. That is not a reason to reject every load — it is a reason to price the whole trip, not the surcharge line.</p>
+
+        <div class="callout callout--good">
+          <span class="callout__title">A simple rule that survives real dispatch calls</span>
+          <p>Set a floor for net per total mile — many one-truck operators use $0.55–$0.75 — and reject any load that lands under it once deadhead is counted. The floor is easier to hold on a phone at 7 a.m. than a mental spreadsheet.</p>
+        </div>
+
+        <h2>How to use the break-even deadhead number</h2>
+        <p>The calculator scans deadhead distances until profit reaches zero and reports the last profitable mile. Use it before you accept:</p>
+        <ol>
+          <li>Enter the posted rate and loaded miles from the rate confirmation.</li>
+          <li>Enter the actual empty miles to the shipper — not the estimate the broker gave you.</li>
+          <li>If your planned deadhead is beyond the break-even number, the load is a loss no matter how urgent it sounds.</li>
+          <li>Check the diesel table: a $0.50 move in fuel changes net by roughly $30 on a 550-mile trip at these numbers, more on longer runs.</li>
+        </ol>
+
+        <div class="faq">
+          <h2>Deadhead and surcharge questions</h2>
+          <details>
+            <summary>What is a normal deadhead percentage for hotshot?</summary>
+            <p>10–15% of total miles is healthy for regional work. Above 20% you are usually repositioning for someone else's freight, and the effective rate falls faster than most drivers realize.</p>
+          </details>
+          <details>
+            <summary>Should I ask the broker for deadhead pay?</summary>
+            <p>You can, and on urgent loads you often get a flat trip fee that covers it. Ask for a total trip price rather than a loaded-mile rate when the deadhead is long; it keeps the conversation on the number that matters.</p>
+          </details>
+          <details>
+            <summary>How is a fuel surcharge calculated?</summary>
+            <p>Most brokers publish a per-mile FSC that rises and falls with a diesel index (often the DOE/EIA weekly average) above a base price. Short hauls are frequently flat-rated or excluded. Read the accessorial section of the rate confirmation before you book.</p>
+          </details>
+          <details>
+            <summary>Does deadhead count against my hours of service?</summary>
+            <p>Yes. Driving empty is driving. It counts toward the 11-hour driving limit and the 14-hour window, so a long empty run costs you not just fuel but the ability to take a second load that day.</p>
+          </details>
+          <details>
+            <summary>Why does my calculator net differ from my bank account?</summary>
+            <p>This number is pre-tax and excludes health insurance, your own draw and any loan principal outside the fixed cost you entered. Use the <a href="../calculators/weekly-take-home.html">weekly take-home calculator</a> to see what actually lands.</p>
+          </details>
+        </div>
+
+        <h2>Sources</h2>
+        <div class="sources">
+          <ol>
+            <li>U.S. Energy Information Administration, <a href="https://www.eia.gov/petroleum/gasdiesel/" rel="nofollow noopener" target="_blank">Gasoline and Diesel Fuel Update</a>, week of Nov 23, 2026: $5.695/gal national average.</li>
+            <li>FMCSA, <a href="https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations" rel="nofollow noopener" target="_blank">Hours of service summary</a> — 11-hour driving limit, 14-hour window.</li>
+            <li>Hotshot rate references: Lane Cost Index national average, Oct 2026 ($2.30/mi); FreightWaves, May 2026 ($1.50–$2.00 typical, up to $3.00 urgent).</li>
+            <li>Fuel economy and wear figures are planning assumptions for a one-ton diesel dually with a 40 ft gooseneck; measure your own over 30 days before relying on them.</li>
+          </ol>
+        </div>
+        <p class="updated">Last reviewed 2026-11-27.</p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Fuel Surcharge and Deadhead Impact Calculator",
+    "url": "https://saemi8007-ux.github.io/hotshotnumbers/calculators/fuel-surcharge-deadhead.html",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div class="site-footer__brand">
+      <a class="brand brand--footer" href="../index.html">
+        <span class="brand__word">Hotshot<span class="brand__accent">Numbers</span></span>
+      </a>
+      <p>Free calculators and plain-English guides for one-ton hotshot operators, new authorities and owner-operators who want the real number behind a load.</p>
+      <p class="site-footer__contact"><a href="mailto:contact@hotshotnumbers.com">contact@hotshotnumbers.com</a></p>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Calculators</h2>
+      <ul>
+        <li><a href="../calculators/cost-per-mile.html">Cost per mile &amp; load profit</a></li>
+        <li><a href="../calculators/startup-breakeven.html">Non-CDL vs CDL startup</a></li>
+        <li><a href="../calculators/fuel-surcharge-deadhead.html">Fuel surcharge &amp; deadhead</a></li>
+        <li><a href="../calculators/weekly-take-home.html">Weekly net take-home</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Guides</h2>
+      <ul>
+        <li><a href="../guides/non-cdl-hotshot-weight-eld-rules.html">Weight &amp; ELD rules</a></li>
+        <li><a href="../guides/true-cost-per-mile-dually-gooseneck.html">True cost per mile</a></li>
+        <li><a href="../guides/deadhead-miles-load-rate.html">Deadhead &amp; load rate</a></li>
+        <li><a href="../guides/hotshot-insurance-cost.html">Insurance cost</a></li>
+        <li><a href="../guides/first-load-checklist.html">First-load checklist</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Site</h2>
+      <ul>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy.html">Privacy policy</a></li>
+        <li><a href="../terms.html">Terms of use</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap site-footer__legal">
+    <p class="disclaimer"><strong>Estimates, not advice.</strong> HotshotNumbers is an independent reference site. We are not a carrier, broker, factor, insurer or dispatcher. Figures are planning estimates built from published sources and the numbers you enter; your costs, rates and legal obligations can differ. Weight, licensing and hours-of-service rules are set by FMCSA, state agencies and the regulations cited on each page — confirm them for your rig, route and commodity, and talk to a qualified professional before making a legal, tax, insurance or business decision.</p>
+    <p class="copyright">&copy; 2026 HotshotNumbers. Rules and rates reviewed 2026-11-27.</p>
+  </div>
+</footer>
+<script>
+/* Progressive enhancement: mark that JS ran, for the no-JS notice on calculators. */
+document.documentElement.classList.add('js');
+</script>
+
+</body>
+</html>

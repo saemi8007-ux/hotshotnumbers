@@ -1,0 +1,4 @@
+# ads.txt for HotshotNumbers
+# After AdSense approval, replace the line below with:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0
+# (use the publisher ID shown in your AdSense account)

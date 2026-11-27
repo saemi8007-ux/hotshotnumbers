@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en" data-ads="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hotshot Cost Per Mile & Load Profit Calculator (2026) | HotshotNumbers</title>
+<meta name="description" content="What a hotshot load really pays: enter rate, loaded and deadhead miles, fuel, fixed costs and factoring to get true cost per mile, net profit and break-even.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/hotshotnumbers/calculators/cost-per-mile.html">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#0e1116">
+<meta property="og:site_name" content="HotshotNumbers">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Hotshot Cost Per Mile & Load Profit Calculator (2026) | HotshotNumbers">
+<meta property="og:description" content="What a hotshot load really pays: enter rate, loaded and deadhead miles, fuel, fixed costs and factoring to get true cost per mile, net profit and break-even.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/hotshotnumbers/calculators/cost-per-mile.html">
+<meta property="og:image" content="https://saemi8007-ux.github.io/hotshotnumbers/assets/img/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hotshot Cost Per Mile & Load Profit Calculator (2026) | HotshotNumbers">
+<meta name="twitter:description" content="What a hotshot load really pays: enter rate, loaded and deadhead miles, fuel, fixed costs and factoring to get true cost per mile, net profit and break-even.">
+<meta name="twitter:image" content="https://saemi8007-ux.github.io/hotshotnumbers/assets/img/og-card.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/css/style.css" as="style">
+<link rel="stylesheet" href="../assets/css/style.css">
+<!-- AdSense loader: after approval, set adsense.enabled=true and adsense.client in config.json, then rebuild.
+     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script>
+/* Brand + site settings, generated from config.json at build time. */
+</script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/calc-core.js" defer></script>
+<script src="../assets/js/ui.js" defer></script>
+<script src="../assets/js/calc-cost-per-mile.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "HotshotNumbers",
+  "url": "https://saemi8007-ux.github.io/hotshotnumbers/",
+  "description": "Real numbers for hotshot trucking. Free hotshot trucking calculators for cost per mile, load profit, startup break-even, fuel surcharge, deadhead and weekly take-home pay.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HotshotNumbers",
+    "url": "https://saemi8007-ux.github.io/hotshotnumbers/",
+    "email": "contact@hotshotnumbers.com"
+  }
+}
+</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../index.html" aria-label="HotshotNumbers home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32" role="presentation">
+          <rect x="1" y="1" width="30" height="30" rx="8" fill="#0e1116"/>
+          <path d="M6 20.5h3.2l1.6-6.2h7.4l1.2 4.1h2.1a2.1 2.1 0 0 1 2.1 2.1v1.4h-1.9" fill="none" stroke="#f2a007" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14.2 18.6h4.6" stroke="#f2a007" stroke-width="1.9" stroke-linecap="round"/>
+          <circle cx="11" cy="21.9" r="1.8" fill="#f2a007"/>
+          <circle cx="20.6" cy="21.9" r="1.8" fill="#f2a007"/>
+        </svg>
+      </span>
+      <span class="brand__word">Hotshot<span class="brand__accent">Numbers</span></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="nav-toggle__text">Menu</span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../calculators/index.html" class="is-active" aria-current="page">Calculators</a>
+      <a href="../guides/index.html">Guides</a>
+      <a href="../resources/glossary.html">Glossary</a>
+      <a href="../about.html">About</a>
+    </nav>
+
+    <a class="btn btn--sm site-header__cta" href="../calculators/cost-per-mile.html">Cost per mile</a>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap page-head">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../calculators/index.html">Calculators</a></li>
+        <li aria-current="page">Cost per mile &amp; load profit</li>
+      </ol>
+    </nav>
+    <h1>Hotshot cost per mile and load profit calculator</h1>
+    <p class="lede">A $1,150 load is not $1,150. Put the rate next to the deadhead, diesel, insurance, truck payment and factoring fee, and you get the only number that matters: what the load leaves in your pocket per loaded mile.</p>
+  </div>
+
+  <div class="wrap calc-layout">
+    <form class="panel" id="cpm-form" novalidate>
+      <div class="panel__head">
+        <h2>Your load and your truck</h2>
+        <p>Pre-filled with 2026 planning defaults for a one-ton dually and 40&nbsp;ft gooseneck. Change anything; results update as you type.</p>
+        <p class="no-js-note">This calculator needs JavaScript. Turn it on to see live results.</p>
+      </div>
+      <div class="panel__body">
+        <fieldset>
+          <legend>The load</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="gross">Load pay <span class="hint-inline">gross, before fees</span></label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="gross" name="gross" type="number" inputmode="decimal" min="0" step="10" value="1150"></div>
+            </div>
+            <div class="field">
+              <label for="loadedMiles">Loaded miles</label>
+              <div class="input-wrap"><input id="loadedMiles" name="loadedMiles" type="number" inputmode="decimal" min="0" step="1" value="450"><span class="unit">mi</span></div>
+            </div>
+            <div class="field">
+              <label for="deadheadMiles">Deadhead miles <span class="hint-inline">empty to pickup</span></label>
+              <div class="input-wrap"><input id="deadheadMiles" name="deadheadMiles" type="number" inputmode="decimal" min="0" step="1" value="60"><span class="unit">mi</span></div>
+            </div>
+            <div class="field">
+              <label for="factoringPct">Factoring fee</label>
+              <div class="input-wrap"><input id="factoringPct" name="factoringPct" type="number" inputmode="decimal" min="0" max="20" step="0.1" value="3"><span class="unit">%</span></div>
+              <p class="hint">0% if you invoice direct and wait for payment.</p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Truck and fuel</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="mpgLoaded">MPG loaded</label>
+              <div class="input-wrap"><input id="mpgLoaded" name="mpgLoaded" type="number" inputmode="decimal" min="1" max="30" step="0.1" value="9.5"><span class="unit">mpg</span></div>
+            </div>
+            <div class="field">
+              <label for="mpgEmpty">MPG empty</label>
+              <div class="input-wrap"><input id="mpgEmpty" name="mpgEmpty" type="number" inputmode="decimal" min="1" max="30" step="0.1" value="12.5"><span class="unit">mpg</span></div>
+            </div>
+            <div class="field">
+              <label for="dieselPrice">Diesel price <span class="hint-inline">EIA, 11/23/26</span></label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="dieselPrice" name="dieselPrice" type="number" inputmode="decimal" min="0" step="0.01" value="5.70"><span class="unit">/gal</span></div>
+            </div>
+            <div class="field">
+              <label for="otherTripCost">Other trip costs <span class="hint-inline">scale, wash</span></label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="otherTripCost" name="otherTripCost" type="number" inputmode="decimal" min="0" step="5" value="0"></div>
+            </div>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="panel__head">
+        <h3>Fixed costs per month</h3>
+        <p>These run whether the truck moves or not. They are spread across your planned miles below.</p>
+      </div>
+      <div class="panel__body">
+        <fieldset>
+          <legend>Monthly fixed costs</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="insMonthly">Insurance</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="insMonthly" name="insMonthly" type="number" inputmode="decimal" min="0" step="10" value="1250"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="truckPayment">Truck payment</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="truckPayment" name="truckPayment" type="number" inputmode="decimal" min="0" step="10" value="970"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="trailerPayment">Trailer payment</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="trailerPayment" name="trailerPayment" type="number" inputmode="decimal" min="0" step="10" value="290"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="permitsMonthly">Plates, permits, IFTA</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="permitsMonthly" name="permitsMonthly" type="number" inputmode="decimal" min="0" step="5" value="60"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="eldMonthly">ELD, dispatch software</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="eldMonthly" name="eldMonthly" type="number" inputmode="decimal" min="0" step="5" value="45"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="parkingMonthly">Parking / yard</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="parkingMonthly" name="parkingMonthly" type="number" inputmode="decimal" min="0" step="5" value="80"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="accountingMonthly">Accounting, tax prep</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="accountingMonthly" name="accountingMonthly" type="number" inputmode="decimal" min="0" step="5" value="75"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="miscMonthly">Phone, subscriptions, misc</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="miscMonthly" name="miscMonthly" type="number" inputmode="decimal" min="0" step="5" value="90"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field field--wide">
+              <label for="plannedMonthlyMiles">Planned total miles per month <span class="hint-inline">loaded + empty</span></label>
+              <div class="input-wrap"><input id="plannedMonthlyMiles" name="plannedMonthlyMiles" type="number" inputmode="decimal" min="0" step="100" value="7000"><span class="unit">mi/mo</span></div>
+              <p class="hint">Fixed total <strong id="fixedTotal">$2,860 / mo</strong> · <strong id="fixedPerMile">$0.409 / mi</strong> at this mileage. Run fewer miles and every load carries more of the fixed cost.</p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Variable costs</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="maintenancePerMile">Maintenance reserve</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="maintenancePerMile" name="maintenancePerMile" type="number" inputmode="decimal" min="0" step="0.01" value="0.12"><span class="unit">/mi</span></div>
+              <p class="hint">$0.10–$0.20/mi keeps a $6,000 repair from ending the month.</p>
+            </div>
+            <div class="field">
+              <label for="tiresPerMile">Tire reserve</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="tiresPerMile" name="tiresPerMile" type="number" inputmode="decimal" min="0" step="0.01" value="0.05"><span class="unit">/mi</span></div>
+              <p class="hint">Six truck tires ≈ $2,100 every 40–50k miles.</p>
+            </div>
+            <div class="field field--wide">
+              <label for="tolls">Tolls for this trip</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="tolls" name="tolls" type="number" inputmode="decimal" min="0" step="1" value="0"></div>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button class="btn btn--ghost btn--sm" type="reset">Reset to defaults</button>
+          <button class="btn btn--ghost btn--sm js-only" type="button" data-share="g:gross,lm:loadedMiles,dh:deadheadMiles,mpl:mpgLoaded,mpe:mpgEmpty,fuel:dieselPrice,ins:insMonthly,truck:truckPayment,trailer:trailerPayment,fac:factoringPct,pmm:plannedMonthlyMiles" data-status="copyStatusForm">Copy link to my numbers</button>
+          <span class="copy-status" id="copyStatusForm"></span>
+        </div>
+      </div>
+    </form>
+
+    <div class="calc-layout__results">
+      <div class="results" id="resultsCard" aria-live="polite">
+        <div class="results__eyebrow"><span>Load result</span><span class="live">Live</span></div>
+        <div class="kpi-hero" id="netHero">
+          <div class="kpi-hero__label">Net profit on this load</div>
+          <div class="kpi-hero__value" id="netValue">$0</div>
+          <div class="kpi-hero__meta" id="netMeta"></div>
+        </div>
+        <p class="results__sub" id="resultSub"></p>
+
+        <div class="kpi-grid">
+          <div class="kpi"><div class="kpi__label">All-in cost per mile</div><div class="kpi__value" id="kpiCpm">$0.000</div></div>
+          <div class="kpi"><div class="kpi__label">Break-even rate <small>/ loaded mi</small></div><div class="kpi__value" id="kpiBreakEven">$0.000</div></div>
+          <div class="kpi"><div class="kpi__label">Your rate <small>/ loaded mi</small></div><div class="kpi__value" id="kpiGrossRpm">$0.000</div></div>
+          <div class="kpi"><div class="kpi__label">Deadhead share</div><div class="kpi__value" id="kpiDeadhead">0%</div></div>
+          <div class="kpi"><div class="kpi__label">Net per loaded mile</div><div class="kpi__value" id="kpiNetLoaded">$0.000</div></div>
+          <div class="kpi"><div class="kpi__label">Break-even pay</div><div class="kpi__value" id="kpiBreakEvenTotal">$0</div></div>
+        </div>
+
+        <div class="verdict" id="verdict">
+          <span class="verdict__icon" aria-hidden="true">
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10" cy="10" r="8"/><path d="M10 6v5M10 14h.01" stroke-linecap="round"/></svg>
+          </span>
+          <div><strong id="verdictTitle">Waiting on numbers</strong><span id="verdictText">Enter the load pay and miles.</span></div>
+        </div>
+
+        <div class="bars">
+          <div class="bars__track" id="barTrack"></div>
+          <div class="bars__legend" id="barLegend"></div>
+        </div>
+
+        <table>
+          <thead><tr><th>Cost line</th><th>$/mi</th><th>Amount</th></tr></thead>
+          <tbody id="breakdownBody"></tbody>
+        </table>
+
+        <p class="results__foot" id="deadheadNote"></p>
+        <p class="results__foot" id="targetLine"></p>
+
+        <div class="results__actions">
+          <button class="btn btn--ghost btn--sm" type="button" data-share="g:gross,lm:loadedMiles,dh:deadheadMiles,mpl:mpgLoaded,mpe:mpgEmpty,fuel:dieselPrice,ins:insMonthly,truck:truckPayment,trailer:trailerPayment,fac:factoringPct,pmm:plannedMonthlyMiles" data-status="copyStatus">Copy link to my numbers</button>
+          <span class="copy-status" id="copyStatus"></span>
+        </div>
+        <p class="results__foot">Estimates only. Fixed costs are spread over your planned miles; taxes, health insurance and depreciation timing are not in this figure.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="prose prose--center">
+      <h2>What the calculator is actually doing</h2>
+      <p>Most rate-per-mile advice stops at the posted rate. That number is paid on loaded miles only, but you buy fuel, tires and insurance on every mile — including the empty ones. This calculator builds the cost of the whole trip, then divides it back out two ways:</p>
+      <ul>
+        <li><strong>All-in cost per mile</strong> = total trip cost ÷ (loaded + deadhead miles). This is what the run costs you.</li>
+        <li><strong>Break-even rate per loaded mile</strong> = the gross pay you need, divided by loaded miles. Below it the load loses money, however good the rate looks.</li>
+        <li><strong>Net per loaded mile</strong> = profit ÷ loaded miles. This is the number to compare between loads, because it already absorbed the deadhead, the fuel and the fixed cost.</li>
+      </ul>
+      <p>Factoring is applied to the gross before anything else, because that is how the fee is charged. Fixed costs are divided by your planned monthly miles and then charged per trip mile — which is why running 5,000 miles instead of 7,000 makes every load look worse, even at the same rate.</p>
+
+      <h2>2026 defaults and where they come from</h2>
+      <div class="table-wrap">
+        <table class="data">
+          <thead><tr><th>Input</th><th class="num">Default</th><th>Source / reasoning</th></tr></thead>
+          <tbody>
+            <tr><td>Diesel price</td><td class="num">$5.70/gal</td><td>EIA U.S. on-highway average, week of Nov 23, 2026 ($5.695).</td></tr>
+            <tr><td>MPG loaded / empty</td><td class="num">9.5 / 12.5</td><td>Typical one-ton diesel dually with a 40 ft gooseneck at 16–20k lb combined; your truck, gearing and terrain will move this.</td></tr>
+            <tr><td>Insurance</td><td class="num">$1,250/mo</td><td>$15,000/year — inside the 2026 new-authority range of $15,000–$22,000 for liability + cargo + physical damage.</td></tr>
+            <tr><td>Maintenance + tires</td><td class="num">$0.12 + $0.05/mi</td><td>Reserve, not a bill: covers brakes, fluids, emissions work and six tires over their life.</td></tr>
+            <tr><td>Factoring</td><td class="num">3.0%</td><td>Solo carriers typically pay 3–5% under $25k/month invoiced; 1.5–3.5% is the general market range.</td></tr>
+            <tr><td>Fixed costs</td><td class="num">$2,860/mo</td><td>Payments on a ~$57k used dually and ~$14k trailer at 15% down, 8.9%, 60 months, plus $15,000/yr insurance and the small fixed lines.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small muted">Sources are listed at the bottom of this page and checked on 2026-11-27. Rates and premiums move; update the inputs to your own numbers before you quote.</p>
+
+      <div class="ad-slot ad-slot--in-article" data-ad="in-article" role="complementary" aria-label="Advertisement">
+  <span class="ad-slot__label">Advertisement</span>
+  <!-- Paste the AdSense unit for "in-article" here -->
+</div>
+
+      <h2>How to use it on a real load</h2>
+      <ol>
+        <li><strong>Enter the offer, not the dream rate.</strong> Use the exact gross pay on the rate confirmation and the deadhead miles to the shipper.</li>
+        <li><strong>Keep one set of fixed costs.</strong> Enter your real monthly insurance, payments and permits once; they do not change per load.</li>
+        <li><strong>Read the break-even pay.</strong> If the offer is under it, the load pays you nothing — no amount of hustle fixes a negative margin.</li>
+        <li><strong>Compare net per loaded mile, then decide.</strong> A $2.60/mi load 250 deadhead miles away often loses to a $2.10/mi load at the next exit.</li>
+      </ol>
+
+      <div class="callout callout--warn">
+        <span class="callout__title">What is not in the number</span>
+        <p>Income tax and self-employment tax are not costs of the load — they come out of profit. Health insurance, your own pay and truck depreciation are also outside this figure (depreciation is real, but it hides inside the payment only while you have a loan). Run the <a href="../calculators/weekly-take-home.html">weekly take-home calculator</a> for the tax side.</p>
+      </div>
+
+      <h2>Common ways a profitable-looking load turns into a loser</h2>
+      <ul>
+        <li><strong>Deadhead is quoted at the loaded rate.</strong> Brokers price the loaded mile. The 80 empty miles to get there are yours, at 12.5 mpg and full fixed cost.</li>
+        <li><strong>Fixed costs are allocated over too many miles.</strong> If you plan 10,000 miles a month and run 6,000, your real fixed cost per mile is 67% higher than the plan.</li>
+        <li><strong>Factoring is forgotten.</strong> 3% of gross on a $1,150 load is $34.50; on $15,000 a week it is $450 a week.</li>
+        <li><strong>Repairs are treated as surprises.</strong> A transmission or emissions repair can run $6,000–$12,000. The maintenance reserve is how that stays a bad month instead of a closed business.</li>
+      </ul>
+
+      <div class="faq">
+        <h2>Questions about hotshot cost per mile</h2>
+        <details>
+          <summary>What is a good cost per mile for a hotshot?</summary>
+          <p>Most working one-ton hotshot operations land between $0.90 and $1.50 all-in per mile in 2026, depending on how new the truck is, what insurance costs in their state and how many miles they run. The number that matters is <em>yours</em>: a paid-off 2019 dually with cheap insurance can run near $0.85, while a new $90k truck with a $22k premium and low monthly miles can exceed $1.60 before profit.</p>
+        </details>
+        <details>
+          <summary>How do I calculate cost per mile including deadhead?</summary>
+          <p>Total every cost for the trip — fuel on loaded <em>and</em> empty miles, maintenance and tire reserves on all miles, allocated fixed costs, tolls and the factoring fee — then divide by loaded plus deadhead miles. For the rate side, divide gross pay by loaded miles only. Comparing a loaded-mile rate to an all-in cost is the most common math error in hotshot pricing.</p>
+        </details>
+        <details>
+          <summary>Should I include my truck payment in cost per mile?</summary>
+          <p>Yes, while you are paying it. The payment is a real monthly cash cost. Once the truck is paid off, replace the payment with a depreciation and replacement reserve — otherwise the truck will look free right up until you need a new one.</p>
+        </details>
+        <details>
+          <summary>What is a realistic deadhead percentage?</summary>
+          <p>Ten to fifteen percent of total miles is a healthy target for regional hotshot work; above 20% you are usually paying to position for someone else's freight. The calculator shows the share and the dollar cost of the empty run on every load.</p>
+        </details>
+        <details>
+          <summary>Does this include taxes?</summary>
+          <p>No. It stops at pre-tax profit. Owner-operators typically set aside 25–30% of profit for federal income tax and the 15.3% self-employment tax, and pay it quarterly. The <a href="../calculators/weekly-take-home.html">weekly take-home calculator</a> applies that reserve.</p>
+        </details>
+        <details>
+          <summary>Why does my number differ from a load board's RPM?</summary>
+          <p>Load boards quote revenue per loaded mile. All-in RPM divides the same revenue by loaded plus empty miles, and net RPM subtracts every cost. A $2.30 loaded rate with 15% deadhead is $1.96 all-in before a single expense.</p>
+        </details>
+      </div>
+
+      <h2>Related calculators and guides</h2>
+      <div class="grid grid--2 mt-2">
+        <a class="card card--link" href="../calculators/fuel-surcharge-deadhead.html">
+          <span class="card__kicker">Calculator</span>
+          <h3>Fuel surcharge &amp; deadhead impact</h3>
+          <p>See how far you can run empty before a load stops paying, and what a $0.50 diesel move does to the net.</p>
+          <span class="card__more">Open calculator →</span>
+        </a>
+        <a class="card card--link" href="../guides/true-cost-per-mile-dually-gooseneck.html">
+          <span class="card__kicker">Guide</span>
+          <h3>The true cost per mile, line by line</h3>
+          <p>What a 1-ton dually and gooseneck actually costs to run in 2026 — fuel, tires, insurance, repairs and the fixed lines nobody budgets for.</p>
+          <span class="card__more">Read the guide →</span>
+        </a>
+      </div>
+
+      <h2>Sources</h2>
+      <div class="sources">
+        <ol>
+          <li>U.S. Energy Information Administration, <a href="https://www.eia.gov/petroleum/gasdiesel/" rel="nofollow noopener" target="_blank">Gasoline and Diesel Fuel Update</a>, week of Nov 23, 2026: U.S. on-highway diesel $5.695/gal.</li>
+          <li>Federal Motor Carrier Safety Administration, <a href="https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations" rel="nofollow noopener" target="_blank">Hours of service summary</a> and 49 CFR 395.1(e) short-haul exceptions.</li>
+          <li>eCFR, <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395/subpart-A/section-395.1" rel="nofollow noopener" target="_blank">49 CFR 395.1</a>.</li>
+          <li>FreightWaves, <a href="https://www.freightwaves.com/checkpoint/hot-shot-insurance/" rel="nofollow noopener" target="_blank">Hotshot insurance cost ranges</a>, 2026; LogRock, non-CDL hotshot insurance cost, updated Feb 2026.</li>
+          <li>Freight factoring rate ranges from published 2026 carrier guides (1–5%, most solo carriers 3–3.5%).</li>
+          <li>Hotshot rate references: FreightWaves (May 2026, $1.50–$2.00/loaded mile, urgent to $3.00); Lane Cost Index national hotshot average, Oct 2026 ($2.30/mi).</li>
+        </ol>
+      </div>
+      <p class="updated">Last reviewed 2026-11-27. Not legal, tax, insurance or dispatch advice.</p>
+    </div>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Hotshot Cost Per Mile & Load Profit Calculator",
+    "url": "https://saemi8007-ux.github.io/hotshotnumbers/calculators/cost-per-mile.html",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any",
+    "browserRequirements": "Requires JavaScript",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "description": "Calculate all-in cost per mile, break-even rate and net profit for a hotshot load, including deadhead miles, fuel, fixed costs and factoring."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is a good cost per mile for a hotshot?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Most working one-ton hotshot operations land between $0.90 and $1.50 all-in per mile in 2026, depending on truck age, insurance cost, state and monthly miles. A paid-off truck can run near $0.85; a new $90k truck with a $22k premium and low miles can exceed $1.60 before profit." }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I calculate cost per mile including deadhead?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Add fuel on loaded and empty miles, maintenance and tire reserves on all miles, allocated fixed costs, tolls and the factoring fee, then divide by loaded plus deadhead miles. Divide gross pay by loaded miles only for the rate side." }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I include my truck payment in cost per mile?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes while you are paying it. Once the truck is paid off, replace the payment with a depreciation and replacement reserve so the truck does not look free until it needs replacing." }
+      },
+      {
+        "@type": "Question",
+        "name": "Does this calculator include taxes?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. It stops at pre-tax profit. Owner-operators typically set aside 25 to 30 percent of profit for federal income tax and the 15.3 percent self-employment tax, paid quarterly." }
+      }
+    ]
+  }
+  </script>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div class="site-footer__brand">
+      <a class="brand brand--footer" href="../index.html">
+        <span class="brand__word">Hotshot<span class="brand__accent">Numbers</span></span>
+      </a>
+      <p>Free calculators and plain-English guides for one-ton hotshot operators, new authorities and owner-operators who want the real number behind a load.</p>
+      <p class="site-footer__contact"><a href="mailto:contact@hotshotnumbers.com">contact@hotshotnumbers.com</a></p>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Calculators</h2>
+      <ul>
+        <li><a href="../calculators/cost-per-mile.html">Cost per mile &amp; load profit</a></li>
+        <li><a href="../calculators/startup-breakeven.html">Non-CDL vs CDL startup</a></li>
+        <li><a href="../calculators/fuel-surcharge-deadhead.html">Fuel surcharge &amp; deadhead</a></li>
+        <li><a href="../calculators/weekly-take-home.html">Weekly net take-home</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Guides</h2>
+      <ul>
+        <li><a href="../guides/non-cdl-hotshot-weight-eld-rules.html">Weight &amp; ELD rules</a></li>
+        <li><a href="../guides/true-cost-per-mile-dually-gooseneck.html">True cost per mile</a></li>
+        <li><a href="../guides/deadhead-miles-load-rate.html">Deadhead &amp; load rate</a></li>
+        <li><a href="../guides/hotshot-insurance-cost.html">Insurance cost</a></li>
+        <li><a href="../guides/first-load-checklist.html">First-load checklist</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Site</h2>
+      <ul>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy.html">Privacy policy</a></li>
+        <li><a href="../terms.html">Terms of use</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap site-footer__legal">
+    <p class="disclaimer"><strong>Estimates, not advice.</strong> HotshotNumbers is an independent reference site. We are not a carrier, broker, factor, insurer or dispatcher. Figures are planning estimates built from published sources and the numbers you enter; your costs, rates and legal obligations can differ. Weight, licensing and hours-of-service rules are set by FMCSA, state agencies and the regulations cited on each page — confirm them for your rig, route and commodity, and talk to a qualified professional before making a legal, tax, insurance or business decision.</p>
+    <p class="copyright">&copy; 2026 HotshotNumbers. Rules and rates reviewed 2026-11-27.</p>
+  </div>
+</footer>
+<script>
+/* Progressive enhancement: mark that JS ran, for the no-JS notice on calculators. */
+document.documentElement.classList.add('js');
+</script>
+
+</body>
+</html>

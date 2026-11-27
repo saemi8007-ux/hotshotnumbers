@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" data-ads="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Owner-Operator Weekly Net Take-Home Calculator (Hotshot) | HotshotNumbers</title>
+<meta name="description" content="Turn a week of hotshot revenue into real take-home pay. Set a 25–30% tax reserve, subtract fuel, fixed costs and factoring, and see what is left for your household.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/hotshotnumbers/calculators/weekly-take-home.html">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#0e1116">
+<meta property="og:site_name" content="HotshotNumbers">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Owner-Operator Weekly Net Take-Home Calculator (Hotshot) | HotshotNumbers">
+<meta property="og:description" content="Turn a week of hotshot revenue into real take-home pay. Set a 25–30% tax reserve, subtract fuel, fixed costs and factoring, and see what is left for your household.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/hotshotnumbers/calculators/weekly-take-home.html">
+<meta property="og:image" content="https://saemi8007-ux.github.io/hotshotnumbers/assets/img/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Owner-Operator Weekly Net Take-Home Calculator (Hotshot) | HotshotNumbers">
+<meta name="twitter:description" content="Turn a week of hotshot revenue into real take-home pay. Set a 25–30% tax reserve, subtract fuel, fixed costs and factoring, and see what is left for your household.">
+<meta name="twitter:image" content="https://saemi8007-ux.github.io/hotshotnumbers/assets/img/og-card.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/css/style.css" as="style">
+<link rel="stylesheet" href="../assets/css/style.css">
+<!-- AdSense loader: after approval, set adsense.enabled=true and adsense.client in config.json, then rebuild.
+     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script>
+/* Brand + site settings, generated from config.json at build time. */
+</script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/calc-core.js" defer></script>
+<script src="../assets/js/ui.js" defer></script>
+<script src="../assets/js/calc-weekly-take-home.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "HotshotNumbers",
+  "url": "https://saemi8007-ux.github.io/hotshotnumbers/",
+  "description": "Real numbers for hotshot trucking. Free hotshot trucking calculators for cost per mile, load profit, startup break-even, fuel surcharge, deadhead and weekly take-home pay.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HotshotNumbers",
+    "url": "https://saemi8007-ux.github.io/hotshotnumbers/",
+    "email": "contact@hotshotnumbers.com"
+  }
+}
+</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../index.html" aria-label="HotshotNumbers home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32" role="presentation">
+          <rect x="1" y="1" width="30" height="30" rx="8" fill="#0e1116"/>
+          <path d="M6 20.5h3.2l1.6-6.2h7.4l1.2 4.1h2.1a2.1 2.1 0 0 1 2.1 2.1v1.4h-1.9" fill="none" stroke="#f2a007" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14.2 18.6h4.6" stroke="#f2a007" stroke-width="1.9" stroke-linecap="round"/>
+          <circle cx="11" cy="21.9" r="1.8" fill="#f2a007"/>
+          <circle cx="20.6" cy="21.9" r="1.8" fill="#f2a007"/>
+        </svg>
+      </span>
+      <span class="brand__word">Hotshot<span class="brand__accent">Numbers</span></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="nav-toggle__text">Menu</span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../calculators/index.html" class="is-active" aria-current="page">Calculators</a>
+      <a href="../guides/index.html">Guides</a>
+      <a href="../resources/glossary.html">Glossary</a>
+      <a href="../about.html">About</a>
+    </nav>
+
+    <a class="btn btn--sm site-header__cta" href="../calculators/cost-per-mile.html">Cost per mile</a>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap page-head">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../calculators/index.html">Calculators</a></li>
+        <li aria-current="page">Weekly net take-home</li>
+      </ol>
+    </nav>
+    <h1>Owner-operator weekly net take-home calculator</h1>
+    <p class="lede">Gross revenue is a truck number. Take-home is a household number. Set aside the tax you will owe, pay the truck, and see what the week actually leaves — plus whether it covers your real weekly budget.</p>
+  </div>
+
+  <div class="wrap calc-layout">
+    <form class="panel" id="th-form" novalidate>
+      <div class="panel__head">
+        <h2>One week on the road</h2>
+        <p>Defaults model a one-ton hotshot running about 1,600 miles a week at 2026 rates. Change them to your settlement sheet.</p>
+        <p class="no-js-note">This calculator needs JavaScript. Turn it on to see live results.</p>
+      </div>
+      <div class="panel__body">
+        <fieldset>
+          <legend>Revenue</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="gross">Gross revenue this week</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="gross" name="gross" type="number" min="0" step="50" value="3600"></div>
+            </div>
+            <div class="field">
+              <label for="miles">Miles driven</label>
+              <div class="input-wrap"><input id="miles" name="miles" type="number" min="0" step="10" value="1600"><span class="unit">mi</span></div>
+            </div>
+            <div class="field">
+              <label for="factoringPct">Factoring fee</label>
+              <div class="input-wrap"><input id="factoringPct" name="factoringPct" type="number" min="0" max="20" step="0.1" value="3"><span class="unit">%</span></div>
+            </div>
+            <div class="field">
+              <label for="hoursPerWeek">Hours worked <span class="hint-inline">for $/hour</span></label>
+              <div class="input-wrap"><input id="hoursPerWeek" name="hoursPerWeek" type="number" min="0" max="120" step="1" value="55"><span class="unit">hr</span></div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Running costs for the week</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="fuel">Fuel</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="fuel" name="fuel" type="number" min="0" step="10" value="1050"></div>
+            </div>
+            <div class="field">
+              <label for="variable">Maintenance, tires, tolls</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="variable" name="variable" type="number" min="0" step="10" value="280"></div>
+            </div>
+            <div class="field field--wide">
+              <label for="monthlyFixed">Fixed costs per month</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="monthlyFixed" name="monthlyFixed" type="number" min="0" step="10" value="2860"><span class="unit">/mo</span></div>
+              <p class="hint">Insurance, truck and trailer payments, plates, ELD, parking, accounting. That is <strong id="thFixedWeekly">$660 / week</strong> at 52 weeks.</p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Tax and household</legend>
+          <div class="field-grid">
+            <div class="field field--wide">
+              <label for="taxPct">Tax set-aside <span class="range-value" id="taxOut">27.5%</span></label>
+              <div class="range-row">
+                <input id="taxPct" name="taxPct" type="range" min="0" max="45" step="0.5" value="27.5">
+              </div>
+              <p class="hint">25–30% is the usual owner-operator range: 15.3% self-employment tax plus federal and state income tax.</p>
+            </div>
+            <div class="field">
+              <label for="savings">Savings / reserve transfer</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="savings" name="savings" type="number" min="0" step="10" value="100"><span class="unit">/wk</span></div>
+            </div>
+            <div class="field">
+              <label for="personal">Household budget</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="personal" name="personal" type="number" min="0" step="10" value="700"><span class="unit">/wk</span></div>
+              <p class="hint">Rent or mortgage, food, utilities, everything outside the truck.</p>
+            </div>
+            <div class="field field--wide">
+              <label for="healthMonthly">Health insurance</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="healthMonthly" name="healthMonthly" type="number" min="0" step="10" value="450"><span class="unit">/mo</span></div>
+              <p class="hint">Owner-operators buy their own. A marketplace silver plan for one adult commonly runs $350–$700 a month before any subsidy.</p>
+            </div>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button class="btn btn--ghost btn--sm" type="reset">Reset to defaults</button>
+          <button class="btn btn--ghost btn--sm js-only" type="button" data-share="g:gross,mi:miles,fac:factoringPct,fuel:fuel,var:variable,fixed:monthlyFixed,tax:taxPct,save:savings,personal:personal,health:healthMonthly" data-status="copyStatusTh">Copy link to my numbers</button>
+          <span class="copy-status" id="copyStatusTh"></span>
+        </div>
+      </div>
+    </form>
+
+    <div class="calc-layout__results">
+      <div class="results" aria-live="polite">
+        <div class="results__eyebrow"><span>This week</span><span class="live">Live</span></div>
+        <div class="kpi-hero" id="thHero">
+          <div class="kpi-hero__label">Take-home after tax set-aside</div>
+          <div class="kpi-hero__value" id="thValue">$0</div>
+          <div class="kpi-hero__meta" id="thMeta"></div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi"><div class="kpi__label">Profit before tax</div><div class="kpi__value" id="thPretax">$0</div></div>
+          <div class="kpi"><div class="kpi__label">Tax set-aside</div><div class="kpi__value" id="thTax">$0</div></div>
+          <div class="kpi"><div class="kpi__label">Quarterly estimate</div><div class="kpi__value" id="thQuarterly">$0</div></div>
+          <div class="kpi"><div class="kpi__label">Annual take-home</div><div class="kpi__value" id="thAnnual">$0</div></div>
+          <div class="kpi"><div class="kpi__label">Take-home per hour</div><div class="kpi__value" id="thHourly">$0</div></div>
+          <div class="kpi"><div class="kpi__label">Pre-tax margin</div><div class="kpi__value" id="thMargin">0%</div></div>
+        </div>
+
+        <table>
+          <thead><tr><th>Weekly money flow</th><th>Amount</th></tr></thead>
+          <tbody id="thBody"></tbody>
+        </table>
+
+        <div class="budget-strip">
+          <div><span>Personal budget + health</span><b id="thBudget">$0 / wk</b></div>
+          <div><span>Left over / short</span><b id="thBuffer">$0</b></div>
+        </div>
+
+        <p class="results__foot" id="thNote"></p>
+
+        <p class="results__sub" style="margin-top:18px;">Take-home at different reserve rates</p>
+        <table>
+          <thead><tr><th>Reserve</th><th>Set aside</th><th>Take-home</th><th>Quarterly</th></tr></thead>
+          <tbody id="thTable"></tbody>
+        </table>
+        <p class="results__foot">Estimates only. Your actual tax depends on entity type, deductions, state and other income. Talk to a CPA who works with truckers.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="prose prose--center">
+        <h2>The order money should leave your account</h2>
+        <p>Most owner-operators get this backwards: they pay themselves first and hope the tax and repairs work out. The weeks when it does not are the ones that end with a payment plan. Run the week in this order instead:</p>
+        <ol>
+          <li><strong>Revenue in.</strong> Gross pay from the broker or shipper, before the factoring fee.</li>
+          <li><strong>Factoring and fuel out.</strong> These are the two costs that scale with every load and cannot be deferred.</li>
+          <li><strong>Fixed costs weekly.</strong> Monthly insurance, payments and plates ÷ 4.33. The truck does not care that it rained all week.</li>
+          <li><strong>Tax set-aside to a separate account.</strong> 25–30% of profit, transferred the day the settlement lands.</li>
+          <li><strong>Reserve and savings.</strong> A maintenance reserve is what turns a $9,000 transmission into an inconvenience.</li>
+          <li><strong>Household.</strong> Whatever is left, and only what is left.</li>
+        </ol>
+
+        <h2>Why 25–30% and not "whatever my refund covers"</h2>
+        <p>An owner-operator pays both halves of Social Security and Medicare: 15.3% self-employment tax on net profit, before any income tax. Add federal income tax and, in most states, a state income tax, and a profitable one-truck operation is usually looking at 22–30% of net profit going to tax. Setting aside 27.5% is a working middle, not a rule of law.</p>
+        <p>Because no one withholds for you, the IRS expects quarterly estimated payments — generally April 15, June 15, September 15 and January 15. Underpaying can trigger a penalty even if you pay in full in April. The calculator shows the quarterly amount next to the weekly number so it is not a surprise four times a year.</p>
+
+        <div class="ad-slot ad-slot--in-article" data-ad="in-article" role="complementary" aria-label="Advertisement">
+  <span class="ad-slot__label">Advertisement</span>
+  <!-- Paste the AdSense unit for "in-article" here -->
+</div>
+
+        <div class="callout callout--warn">
+          <span class="callout__title">Reserve on profit, not on gross</span>
+          <p>New carriers sometimes set aside 30% of revenue. That is far more than they owe and it starves the business of fuel money. Set aside a percentage of <em>profit</em> — revenue after business costs — and keep the reserve in a separate account you do not carry a debit card for.</p>
+        </div>
+
+        <h2>What "take-home" means here</h2>
+        <p>The big number is what the week leaves after factoring, fuel, maintenance, fixed costs, the tax set-aside and any savings transfer. It is not your draw and it is not your taxable income. The strip below the table compares it with your household budget plus health insurance, because that is the comparison that tells you whether the business is funding your life or quietly borrowing from next month.</p>
+        <p>If the buffer is negative every week, the fix is rarely "drive more." It is usually one of: a rate floor that counts deadhead, a fixed cost that is too high for the miles you run, or a payment on a truck that is worth more than the freight it can book.</p>
+
+        <div class="faq">
+          <h2>Take-home questions</h2>
+          <details>
+            <summary>How much should an owner-operator set aside for taxes?</summary>
+            <p>25–30% of net profit is the common range for a one-truck operation. Self-employment tax alone is 15.3%; federal income tax and state tax make up the rest. If you had a W-2 job earlier in the year, your safe harbor may be lower — check with a CPA.</p>
+          </details>
+          <details>
+            <summary>Is take-home the same as my pay?</summary>
+            <p>No. As a sole proprietor or single-member LLC you do not take a wage; you take draws from profit. The calculator's take-home is the cash available for draws after the tax set-aside and savings. Keep draws below it.</p>
+          </details>
+          <details>
+            <summary>Can I deduct health insurance?</summary>
+            <p>Self-employed people can often deduct health insurance premiums for themselves and their family, subject to limits and coordination with marketplace subsidies. It is a deduction, not a payment — you still pay the premium monthly.</p>
+          </details>
+          <details>
+            <summary>What if I only run part of the year?</summary>
+            <p>Annualize the weeks you actually work, not 52. A hotshot that runs 40 weeks at this take-home is not the same business as one that runs 50, and the fixed costs keep running in the off weeks.</p>
+          </details>
+          <details>
+            <summary>How do I handle a week with a big repair?</summary>
+            <p>Take it from the maintenance reserve before the tax set-aside, and record it as a business expense. A repair does reduce taxable profit — but it still has to be paid in cash first, which is why the reserve exists.</p>
+          </details>
+        </div>
+
+        <h2>Sources</h2>
+        <div class="sources">
+          <ol>
+            <li>IRS, <a href="https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes" rel="nofollow noopener" target="_blank">Self-employment tax</a> — 15.3% on net earnings.</li>
+            <li>IRS, <a href="https://www.irs.gov/forms-pubs/about-form-1040-es" rel="nofollow noopener" target="_blank">Form 1040-ES</a> — estimated tax for individuals and due dates.</li>
+            <li>IRS, <a href="https://www.irs.gov/taxtopics/tc502" rel="nofollow noopener" target="_blank">Topic 502: medical and dental expenses</a> and the self-employed health insurance deduction (Publication 535).</li>
+            <li>Diesel price: EIA U.S. on-highway average, week of Nov 23, 2026.</li>
+            <li>Factoring fee range: 1–5% of invoice; most solo carriers pay 2–3.5% (2026 carrier guides).</li>
+          </ol>
+        </div>
+        <p class="updated">Last reviewed 2026-11-27. Not tax advice. Confirm your rate, entity and deductions with a qualified tax professional.</p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Owner-Operator Weekly Net Take-Home Calculator",
+    "url": "https://saemi8007-ux.github.io/hotshotnumbers/calculators/weekly-take-home.html",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div class="site-footer__brand">
+      <a class="brand brand--footer" href="../index.html">
+        <span class="brand__word">Hotshot<span class="brand__accent">Numbers</span></span>
+      </a>
+      <p>Free calculators and plain-English guides for one-ton hotshot operators, new authorities and owner-operators who want the real number behind a load.</p>
+      <p class="site-footer__contact"><a href="mailto:contact@hotshotnumbers.com">contact@hotshotnumbers.com</a></p>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Calculators</h2>
+      <ul>
+        <li><a href="../calculators/cost-per-mile.html">Cost per mile &amp; load profit</a></li>
+        <li><a href="../calculators/startup-breakeven.html">Non-CDL vs CDL startup</a></li>
+        <li><a href="../calculators/fuel-surcharge-deadhead.html">Fuel surcharge &amp; deadhead</a></li>
+        <li><a href="../calculators/weekly-take-home.html">Weekly net take-home</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Guides</h2>
+      <ul>
+        <li><a href="../guides/non-cdl-hotshot-weight-eld-rules.html">Weight &amp; ELD rules</a></li>
+        <li><a href="../guides/true-cost-per-mile-dually-gooseneck.html">True cost per mile</a></li>
+        <li><a href="../guides/deadhead-miles-load-rate.html">Deadhead &amp; load rate</a></li>
+        <li><a href="../guides/hotshot-insurance-cost.html">Insurance cost</a></li>
+        <li><a href="../guides/first-load-checklist.html">First-load checklist</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Site</h2>
+      <ul>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy.html">Privacy policy</a></li>
+        <li><a href="../terms.html">Terms of use</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap site-footer__legal">
+    <p class="disclaimer"><strong>Estimates, not advice.</strong> HotshotNumbers is an independent reference site. We are not a carrier, broker, factor, insurer or dispatcher. Figures are planning estimates built from published sources and the numbers you enter; your costs, rates and legal obligations can differ. Weight, licensing and hours-of-service rules are set by FMCSA, state agencies and the regulations cited on each page — confirm them for your rig, route and commodity, and talk to a qualified professional before making a legal, tax, insurance or business decision.</p>
+    <p class="copyright">&copy; 2026 HotshotNumbers. Rules and rates reviewed 2026-11-27.</p>
+  </div>
+</footer>
+<script>
+/* Progressive enhancement: mark that JS ran, for the no-JS notice on calculators. */
+document.documentElement.classList.add('js');
+</script>
+
+</body>
+</html>

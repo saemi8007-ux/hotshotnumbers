@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en" data-ads="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Non-CDL vs CDL Hotshot Startup & Break-Even Calculator | HotshotNumbers</title>
+<meta name="description" content="Compare the cash it takes to start a non-CDL 1-ton hotshot against a CDL rig, then see monthly break-even miles, payback and three-year cash at your own rates.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/hotshotnumbers/calculators/startup-breakeven.html">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#0e1116">
+<meta property="og:site_name" content="HotshotNumbers">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Non-CDL vs CDL Hotshot Startup & Break-Even Calculator | HotshotNumbers">
+<meta property="og:description" content="Compare the cash it takes to start a non-CDL 1-ton hotshot against a CDL rig, then see monthly break-even miles, payback and three-year cash at your own rates.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/hotshotnumbers/calculators/startup-breakeven.html">
+<meta property="og:image" content="https://saemi8007-ux.github.io/hotshotnumbers/assets/img/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Non-CDL vs CDL Hotshot Startup & Break-Even Calculator | HotshotNumbers">
+<meta name="twitter:description" content="Compare the cash it takes to start a non-CDL 1-ton hotshot against a CDL rig, then see monthly break-even miles, payback and three-year cash at your own rates.">
+<meta name="twitter:image" content="https://saemi8007-ux.github.io/hotshotnumbers/assets/img/og-card.png">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/css/style.css" as="style">
+<link rel="stylesheet" href="../assets/css/style.css">
+<!-- AdSense loader: after approval, set adsense.enabled=true and adsense.client in config.json, then rebuild.
+     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script>
+/* Brand + site settings, generated from config.json at build time. */
+</script>
+<script src="../assets/js/config.js"></script>
+<script src="../assets/js/calc-core.js" defer></script>
+<script src="../assets/js/ui.js" defer></script>
+<script src="../assets/js/calc-startup.js" defer></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "HotshotNumbers",
+  "url": "https://saemi8007-ux.github.io/hotshotnumbers/",
+  "description": "Real numbers for hotshot trucking. Free hotshot trucking calculators for cost per mile, load profit, startup break-even, fuel surcharge, deadhead and weekly take-home pay.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HotshotNumbers",
+    "url": "https://saemi8007-ux.github.io/hotshotnumbers/",
+    "email": "contact@hotshotnumbers.com"
+  }
+}
+</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="../index.html" aria-label="HotshotNumbers home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32" role="presentation">
+          <rect x="1" y="1" width="30" height="30" rx="8" fill="#0e1116"/>
+          <path d="M6 20.5h3.2l1.6-6.2h7.4l1.2 4.1h2.1a2.1 2.1 0 0 1 2.1 2.1v1.4h-1.9" fill="none" stroke="#f2a007" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14.2 18.6h4.6" stroke="#f2a007" stroke-width="1.9" stroke-linecap="round"/>
+          <circle cx="11" cy="21.9" r="1.8" fill="#f2a007"/>
+          <circle cx="20.6" cy="21.9" r="1.8" fill="#f2a007"/>
+        </svg>
+      </span>
+      <span class="brand__word">Hotshot<span class="brand__accent">Numbers</span></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="nav-toggle__text">Menu</span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="../calculators/index.html" class="is-active" aria-current="page">Calculators</a>
+      <a href="../guides/index.html">Guides</a>
+      <a href="../resources/glossary.html">Glossary</a>
+      <a href="../about.html">About</a>
+    </nav>
+
+    <a class="btn btn--sm site-header__cta" href="../calculators/cost-per-mile.html">Cost per mile</a>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap page-head">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="../calculators/index.html">Calculators</a></li>
+        <li aria-current="page">Startup &amp; break-even</li>
+      </ol>
+    </nav>
+    <h1>Non-CDL vs CDL hotshot startup and break-even calculator</h1>
+    <p class="lede">A non-CDL rig is cheaper to buy. A CDL rig earns more per mile and hauls freight the pickup cannot touch. This compares both on the numbers that decide it: cash at signing, monthly break-even miles, payback on your startup cash and 36-month cash.</p>
+  </div>
+
+  <div class="wrap" style="padding-bottom: 8px;">
+    <div class="results compare-results" id="startup-results" aria-live="polite">
+      <div class="results__eyebrow"><span>Scenario comparison</span><span class="live">Live</span></div>
+      <div class="kpi-hero" id="startupHero">
+        <div class="kpi-hero__label">Result on 36-month cash</div>
+        <div class="kpi-hero__value" id="startupWinner" style="font-size: clamp(1.5rem, 1rem + 1.6vw, 2.1rem);">—</div>
+        <div class="kpi-hero__meta" id="startupMeta"></div>
+      </div>
+
+      <div class="scenario-mini">
+        <div class="scenario-mini__card">
+          <h3>Non-CDL 1-ton + gooseneck</h3>
+          <div class="scenario-mini__row"><span>Cash to start</span><b id="aCash">—</b></div>
+          <div class="scenario-mini__row"><span>Payment</span><b id="aPayment">—</b></div>
+          <div class="scenario-mini__row"><span>Fixed / month</span><b id="aFixed">—</b></div>
+        </div>
+        <div class="scenario-mini__card">
+          <h3>CDL 1-ton heavy + gooseneck</h3>
+          <div class="scenario-mini__row"><span>Cash to start</span><b id="bCash">—</b></div>
+          <div class="scenario-mini__row"><span>Payment</span><b id="bPayment">—</b></div>
+          <div class="scenario-mini__row"><span>Fixed / month</span><b id="bFixed">—</b></div>
+        </div>
+      </div>
+
+      <div class="table-wrap table-wrap--dark mt-3">
+        <table class="scenario-table">
+          <thead>
+            <tr><th>Metric</th><th>Non-CDL</th><th>CDL</th></tr>
+          </thead>
+          <tbody id="compareBody"></tbody>
+        </table>
+      </div>
+
+      <p class="results__foot" id="breakEvenNote"></p>
+      <p class="results__foot" id="diffLine"></p>
+      <p class="results__foot">Green marks the better number in each row. Lower is better for cash, payments, break-even miles and payback; higher is better for monthly net and 36-month cash. Estimates only.</p>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <form id="startup-form" class="compare-inputs" novalidate>
+      <section class="scenario">
+        <header class="scenario__head">
+          <span class="badge">Setup A</span>
+          <h2>Non-CDL: 1-ton dually + gooseneck</h2>
+          <p>Combined rating at or under 26,000 lb. No CDL, lighter freight, lower rate.</p>
+        </header>
+
+        <fieldset>
+          <legend>Equipment and cash</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="aTruck">Used dually</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aTruck" name="aTruck" type="number" min="0" step="1000" value="48000"></div>
+            </div>
+            <div class="field">
+              <label for="aTrailer">Gooseneck trailer</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aTrailer" name="aTrailer" type="number" min="0" step="500" value="14000"></div>
+            </div>
+            <div class="field">
+              <label for="aDown">Down payment</label>
+              <div class="input-wrap"><input id="aDown" name="aDown" type="number" min="0" max="100" step="1" value="15"><span class="unit">%</span></div>
+            </div>
+            <div class="field">
+              <label for="aApr">APR</label>
+              <div class="input-wrap"><input id="aApr" name="aApr" type="number" min="0" max="30" step="0.1" value="8.9"><span class="unit">%</span></div>
+            </div>
+            <div class="field">
+              <label for="aTerm">Loan term</label>
+              <div class="input-wrap"><input id="aTerm" name="aTerm" type="number" min="1" max="120" step="6" value="60"><span class="unit">mo</span></div>
+            </div>
+            <div class="field">
+              <label for="aEquip">Securement gear</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aEquip" name="aEquip" type="number" min="0" step="100" value="2000"></div>
+            </div>
+            <div class="field">
+              <label for="aIns">Insurance, year 1</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aIns" name="aIns" type="number" min="0" step="500" value="15000"><span class="unit">/yr</span></div>
+            </div>
+            <div class="field">
+              <label for="aFilings">Filings &amp; plates</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aFilings" name="aFilings" type="number" min="0" step="50" value="600"></div>
+            </div>
+            <div class="field">
+              <label for="aOneTime">LLC, EIN, setup</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aOneTime" name="aOneTime" type="number" min="0" step="100" value="800"></div>
+            </div>
+            <div class="field">
+              <label for="aReserve">Operating reserve</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aReserve" name="aReserve" type="number" min="0" step="500" value="8000"></div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Monthly fixed</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="aPermits">Plates, permits, IFTA</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aPermits" name="aPermits" type="number" min="0" step="5" value="60"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="aEld">ELD, software</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aEld" name="aEld" type="number" min="0" step="5" value="45"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="aParking">Parking / yard</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aParking" name="aParking" type="number" min="0" step="5" value="80"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="aAcct">Accounting</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aAcct" name="aAcct" type="number" min="0" step="5" value="75"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="aMisc">Phone, subscriptions</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aMisc" name="aMisc" type="number" min="0" step="5" value="90"><span class="unit">/mo</span></div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Revenue and running costs</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="aRate">Rate per loaded mile</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aRate" name="aRate" type="number" min="0" step="0.05" value="1.85"></div>
+            </div>
+            <div class="field">
+              <label for="aMiles">Miles per month</label>
+              <div class="input-wrap"><input id="aMiles" name="aMiles" type="number" min="0" step="100" value="7000"><span class="unit">mi</span></div>
+            </div>
+            <div class="field">
+              <label for="aDeadhead">Deadhead share</label>
+              <div class="input-wrap"><input id="aDeadhead" name="aDeadhead" type="number" min="0" max="60" step="1" value="12"><span class="unit">%</span></div>
+            </div>
+            <div class="field">
+              <label for="aMpgL">MPG loaded</label>
+              <div class="input-wrap"><input id="aMpgL" name="aMpgL" type="number" min="1" max="30" step="0.1" value="9.5"><span class="unit">mpg</span></div>
+            </div>
+            <div class="field">
+              <label for="aMpgE">MPG empty</label>
+              <div class="input-wrap"><input id="aMpgE" name="aMpgE" type="number" min="1" max="30" step="0.1" value="12.5"><span class="unit">mpg</span></div>
+            </div>
+            <div class="field">
+              <label for="aDiesel">Diesel</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aDiesel" name="aDiesel" type="number" min="0" step="0.05" value="5.70"><span class="unit">/gal</span></div>
+            </div>
+            <div class="field">
+              <label for="aVar">Maintenance + tires</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="aVar" name="aVar" type="number" min="0" step="0.01" value="0.17"><span class="unit">/mi</span></div>
+            </div>
+            <div class="field">
+              <label for="aFactoring">Factoring fee</label>
+              <div class="input-wrap"><input id="aFactoring" name="aFactoring" type="number" min="0" max="20" step="0.1" value="3"><span class="unit">%</span></div>
+            </div>
+          </div>
+        </fieldset>
+      </section>
+
+      <section class="scenario">
+        <header class="scenario__head">
+          <span class="badge badge--ink">Setup B</span>
+          <h2>CDL: heavy 1-ton + heavier gooseneck</h2>
+          <p>Over 26,000 lb combined. Class A required, heavier freight, higher rate and insurance.</p>
+        </header>
+
+        <fieldset>
+          <legend>Equipment and cash</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="bTruck">Truck (F-450 / 4500 class)</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bTruck" name="bTruck" type="number" min="0" step="1000" value="95000"></div>
+            </div>
+            <div class="field">
+              <label for="bTrailer">Heavy gooseneck</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bTrailer" name="bTrailer" type="number" min="0" step="500" value="28000"></div>
+            </div>
+            <div class="field">
+              <label for="bDown">Down payment</label>
+              <div class="input-wrap"><input id="bDown" name="bDown" type="number" min="0" max="100" step="1" value="15"><span class="unit">%</span></div>
+            </div>
+            <div class="field">
+              <label for="bApr">APR</label>
+              <div class="input-wrap"><input id="bApr" name="bApr" type="number" min="0" max="30" step="0.1" value="8.9"><span class="unit">%</span></div>
+            </div>
+            <div class="field">
+              <label for="bTerm">Loan term</label>
+              <div class="input-wrap"><input id="bTerm" name="bTerm" type="number" min="1" max="120" step="6" value="60"><span class="unit">mo</span></div>
+            </div>
+            <div class="field">
+              <label for="bEquip">Securement gear</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bEquip" name="bEquip" type="number" min="0" step="100" value="3000"></div>
+            </div>
+            <div class="field">
+              <label for="bIns">Insurance, year 1</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bIns" name="bIns" type="number" min="0" step="500" value="22000"><span class="unit">/yr</span></div>
+            </div>
+            <div class="field">
+              <label for="bFilings">Filings &amp; plates</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bFilings" name="bFilings" type="number" min="0" step="50" value="600"></div>
+            </div>
+            <div class="field">
+              <label for="bOneTime">CDL school + LLC</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bOneTime" name="bOneTime" type="number" min="0" step="100" value="6000"></div>
+            </div>
+            <div class="field">
+              <label for="bReserve">Operating reserve</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bReserve" name="bReserve" type="number" min="0" step="500" value="10000"></div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Monthly fixed</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="bPermits">Plates, permits, IFTA</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bPermits" name="bPermits" type="number" min="0" step="5" value="90"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="bEld">ELD, software</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bEld" name="bEld" type="number" min="0" step="5" value="45"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="bParking">Parking / yard</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bParking" name="bParking" type="number" min="0" step="5" value="100"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="bAcct">Accounting</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bAcct" name="bAcct" type="number" min="0" step="5" value="90"><span class="unit">/mo</span></div>
+            </div>
+            <div class="field">
+              <label for="bMisc">Phone, subscriptions</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bMisc" name="bMisc" type="number" min="0" step="5" value="90"><span class="unit">/mo</span></div>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Revenue and running costs</legend>
+          <div class="field-grid">
+            <div class="field">
+              <label for="bRate">Rate per loaded mile</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bRate" name="bRate" type="number" min="0" step="0.05" value="2.45"></div>
+            </div>
+            <div class="field">
+              <label for="bMiles">Miles per month</label>
+              <div class="input-wrap"><input id="bMiles" name="bMiles" type="number" min="0" step="100" value="8000"><span class="unit">mi</span></div>
+            </div>
+            <div class="field">
+              <label for="bDeadhead">Deadhead share</label>
+              <div class="input-wrap"><input id="bDeadhead" name="bDeadhead" type="number" min="0" max="60" step="1" value="12"><span class="unit">%</span></div>
+            </div>
+            <div class="field">
+              <label for="bMpgL">MPG loaded</label>
+              <div class="input-wrap"><input id="bMpgL" name="bMpgL" type="number" min="1" max="30" step="0.1" value="8.0"><span class="unit">mpg</span></div>
+            </div>
+            <div class="field">
+              <label for="bMpgE">MPG empty</label>
+              <div class="input-wrap"><input id="bMpgE" name="bMpgE" type="number" min="1" max="30" step="0.1" value="10.5"><span class="unit">mpg</span></div>
+            </div>
+            <div class="field">
+              <label for="bDiesel">Diesel</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bDiesel" name="bDiesel" type="number" min="0" step="0.05" value="5.70"><span class="unit">/gal</span></div>
+            </div>
+            <div class="field">
+              <label for="bVar">Maintenance + tires</label>
+              <div class="input-wrap"><span class="prefix">$</span><input id="bVar" name="bVar" type="number" min="0" step="0.01" value="0.20"><span class="unit">/mi</span></div>
+            </div>
+            <div class="field">
+              <label for="bFactoring">Factoring fee</label>
+              <div class="input-wrap"><input id="bFactoring" name="bFactoring" type="number" min="0" max="20" step="0.1" value="3"><span class="unit">%</span></div>
+            </div>
+          </div>
+        </fieldset>
+      </section>
+
+      <div class="form-actions" style="grid-column: 1 / -1;">
+        <button class="btn btn--ghost btn--sm" type="reset">Reset to defaults</button>
+        <button class="btn btn--ghost btn--sm js-only" type="button" data-share="aRate:aRate,aMiles:aMiles,aIns:aIns,bRate:bRate,bMiles:bMiles,bIns:bIns" data-status="copyStatusStartup">Copy link to my numbers</button>
+        <span class="copy-status" id="copyStatusStartup"></span>
+        <a class="btn btn--ghost btn--sm" href="#startup-results">Back to results ↑</a>
+        <span class="hint">Loan payment uses a standard amortized calculation on the financed balance.</span>
+      </div>
+    </form>
+  </div>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="prose prose--center">
+        <h2>What the comparison is really testing</h2>
+        <p>Both rigs do the same job: move an urgent load from a shipper to a receiver faster than a semi will. The difference is the ceiling. A non-CDL setup stays at or under 26,000 lb combined, which keeps you out of the CDL requirement but caps legal payload around 8,000–12,000 lb depending on how the truck and trailer are spec'd. A CDL one-ton can carry 16,000 lb and more, and that is the freight that pays $2.20–$2.80 a mile instead of $1.70–$2.00.</p>
+        <p>So the question is not which rig is cheaper. It is whether the extra monthly revenue covers the extra cash, payment, insurance and fuel — and how long it takes to get the bigger check back.</p>
+
+        <h2>Where the startup cash actually goes</h2>
+        <div class="table-wrap">
+          <table class="data">
+            <thead><tr><th>Line</th><th class="num">2026 range</th><th>Note</th></tr></thead>
+            <tbody>
+              <tr><td>Used 1-ton dually</td><td class="num">$30,000–$60,000</td><td>2019–2022 trucks with 40–100k miles; condition and emissions history matter more than year.</td></tr>
+              <tr><td>40 ft gooseneck</td><td class="num">$8,000–$22,000</td><td>Used at the low end, new 14k–16k payload decks at the top.</td></tr>
+              <tr><td>Securement gear</td><td class="num">$1,000–$3,000</td><td>Straps, chains, binders, edge protection, tarps, headache rack.</td></tr>
+              <tr><td>MC authority + USDOT</td><td class="num">$300 + $0</td><td>$300 per operating authority; the USDOT number itself is free.</td></tr>
+              <tr><td>BOC-3 + UCR</td><td class="num">$25–$50 + $46</td><td>UCR 0–2 vehicles is $46 for 2026, $55 for 2027.</td></tr>
+              <tr><td>Insurance, year one</td><td class="num">$15,000–$22,000</td><td>Full package for a new authority; median reported hotshot premium was $19,680.</td></tr>
+              <tr><td>Cash reserve</td><td class="num">$5,000–$10,000</td><td>Brokers pay in 30–45 days. Without a reserve the first month is financed on a credit card.</td></tr>
+              <tr><td>CDL school (CDL setup only)</td><td class="num">$3,000–$7,000</td><td>Plus 4–8 weeks not earning.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="ad-slot ad-slot--in-article" data-ad="in-article" role="complementary" aria-label="Advertisement">
+  <span class="ad-slot__label">Advertisement</span>
+  <!-- Paste the AdSense unit for "in-article" here -->
+</div>
+
+        <h2>Break-even miles: the number that decides if the rig works</h2>
+        <p>Break-even miles per month is monthly fixed cost divided by contribution per mile — the rate left after fuel, maintenance and factoring on each mile you actually drive, loaded and empty. It answers a simpler question than profit: how much do I have to run before this truck stops costing me money?</p>
+        <p>In the default example the non-CDL rig needs roughly 3,300 miles a month and the CDL rig roughly 3,700 — but the CDL rig earns about $2,100 more a month at the modeled rates. That gap is the whole argument for the bigger truck, and it disappears fast if the heavy freight market softens or if you cannot keep 8,000 miles on the clock.</p>
+
+        <div class="callout callout--info">
+          <span class="callout__title">Do not finance the reserve</span>
+          <p>The operating reserve is not optional spending money. It covers fuel, a repair and your own living costs until the first factored invoices clear. A rig that starts with zero reserve usually misses its first insurance payment, and that is the fastest way to lose the authority.</p>
+        </div>
+
+        <h2>What changes the answer fastest</h2>
+        <ul>
+          <li><strong>Insurance.</strong> A $7,000 swing in the annual premium is $583 a month, or about 700 break-even miles.</li>
+          <li><strong>Rate.</strong> Ten cents a loaded mile moves monthly net by roughly $600 at 7,000 miles.</li>
+          <li><strong>Utilization.</strong> The payment and insurance do not shrink when the phone is quiet. Every month under 5,000 miles raises the fixed cost carried by the miles you do run.</li>
+          <li><strong>Down payment.</strong> Going from 15% to 25% down cuts the payment but adds cash at signing; the calculator shows both sides at once.</li>
+        </ul>
+
+        <div class="faq">
+          <h2>Startup questions</h2>
+          <details>
+            <summary>How much does it cost to start hotshot trucking in 2026?</summary>
+            <p>A used non-CDL setup typically lands around $60,000 all-in, with bare-bones builds near $25,000–$45,000 and new or CDL-capable rigs past $130,000. The truck and trailer are 80–90% of it; the federal filings are under $500.</p>
+          </details>
+          <details>
+            <summary>Do I need a CDL for a 1-ton hotshot?</summary>
+            <p>Only if the combination is rated or loaded above 26,000 lb. A dually at roughly 13,000–14,000 lb GVWR with a 12,000–14,000 lb gooseneck is the standard non-CDL spec. The moment the combination's rating or actual weight crosses 26,000 lb, a Class A is generally required. See the <a href="../guides/non-cdl-hotshot-weight-eld-rules.html">weight and ELD guide</a> for the exact thresholds.</p>
+          </details>
+          <details>
+            <summary>Is a CDL worth it for hotshot?</summary>
+            <p>It is worth it when you can keep heavy freight booked. The CDL rig costs $15,000–$40,000 more to start and $1,000–$2,000 more a month to carry, but it earns $0.40–$0.80 more per loaded mile and can haul loads the non-CDL truck cannot. If your lane is light general freight, the non-CDL rig usually pays back faster.</p>
+          </details>
+          <details>
+            <summary>How long until a hotshot pays for itself?</summary>
+            <p>On the defaults here, startup cash comes back in roughly 7–9 months of steady work. Treat anything under 18 months as a good outcome in this market, and remember the truck is also an asset you can sell — the calculator measures cash recovery, not resale value.</p>
+          </details>
+          <details>
+            <summary>Should I lease on to a carrier instead?</summary>
+            <p>Leasing on cuts startup cost and paperwork, and the carrier's authority covers the load. It also takes 20–40% of gross and leaves you without an asset or a customer relationship. Run both: leased-on economics belong in the <a href="../calculators/weekly-take-home.html">weekly take-home calculator</a>.</p>
+          </details>
+        </div>
+
+        <h2>Sources</h2>
+        <div class="sources">
+          <ol>
+            <li>FMCSA, <a href="https://www.fmcsa.dot.gov/registration/operating-authority" rel="nofollow noopener" target="_blank">Operating authority</a> — $300 per authority; USDOT number has no fee.</li>
+            <li>UCR Plan, <a href="https://plan.ucr.gov/fee-brackets/" rel="nofollow noopener" target="_blank">fee brackets</a> — 0–2 vehicles: $46 (2026), $55 (2027).</li>
+            <li>49 CFR 360.3T (fee schedule), 49 CFR 366 (process agents, BOC-3).</li>
+            <li>Hotshot insurance ranges: LogRock (Feb 2026), FreightWaves 2026 guide, Insureon average $10,757/yr; new-authority median $19,680 from 113 reported premiums (Nov 2026).</li>
+            <li>Truck and trailer price ranges: 2026 dealer and market guides; used dually $30,000–$60,000, 40 ft gooseneck $8,000–$22,000.</li>
+            <li>Rate ranges: FreightWaves (May 2026) and 2026 carrier pricing guides ($1.70–$2.00 non-CDL, $2.20–$2.80 CDL).</li>
+            <li>Diesel: EIA U.S. on-highway average, week of Nov 23, 2026.</li>
+          </ol>
+        </div>
+        <p class="updated">Last reviewed 2026-11-27. Not financial, legal or insurance advice.</p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Non-CDL vs CDL Hotshot Startup & Break-Even Calculator",
+    "url": "https://saemi8007-ux.github.io/hotshotnumbers/calculators/startup-breakeven.html",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div class="site-footer__brand">
+      <a class="brand brand--footer" href="../index.html">
+        <span class="brand__word">Hotshot<span class="brand__accent">Numbers</span></span>
+      </a>
+      <p>Free calculators and plain-English guides for one-ton hotshot operators, new authorities and owner-operators who want the real number behind a load.</p>
+      <p class="site-footer__contact"><a href="mailto:contact@hotshotnumbers.com">contact@hotshotnumbers.com</a></p>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Calculators</h2>
+      <ul>
+        <li><a href="../calculators/cost-per-mile.html">Cost per mile &amp; load profit</a></li>
+        <li><a href="../calculators/startup-breakeven.html">Non-CDL vs CDL startup</a></li>
+        <li><a href="../calculators/fuel-surcharge-deadhead.html">Fuel surcharge &amp; deadhead</a></li>
+        <li><a href="../calculators/weekly-take-home.html">Weekly net take-home</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Guides</h2>
+      <ul>
+        <li><a href="../guides/non-cdl-hotshot-weight-eld-rules.html">Weight &amp; ELD rules</a></li>
+        <li><a href="../guides/true-cost-per-mile-dually-gooseneck.html">True cost per mile</a></li>
+        <li><a href="../guides/deadhead-miles-load-rate.html">Deadhead &amp; load rate</a></li>
+        <li><a href="../guides/hotshot-insurance-cost.html">Insurance cost</a></li>
+        <li><a href="../guides/first-load-checklist.html">First-load checklist</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Site</h2>
+      <ul>
+        <li><a href="../about.html">About</a></li>
+        <li><a href="../contact.html">Contact</a></li>
+        <li><a href="../privacy.html">Privacy policy</a></li>
+        <li><a href="../terms.html">Terms of use</a></li>
+        <li><a href="../sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap site-footer__legal">
+    <p class="disclaimer"><strong>Estimates, not advice.</strong> HotshotNumbers is an independent reference site. We are not a carrier, broker, factor, insurer or dispatcher. Figures are planning estimates built from published sources and the numbers you enter; your costs, rates and legal obligations can differ. Weight, licensing and hours-of-service rules are set by FMCSA, state agencies and the regulations cited on each page — confirm them for your rig, route and commodity, and talk to a qualified professional before making a legal, tax, insurance or business decision.</p>
+    <p class="copyright">&copy; 2026 HotshotNumbers. Rules and rates reviewed 2026-11-27.</p>
+  </div>
+</footer>
+<script>
+/* Progressive enhancement: mark that JS ran, for the no-JS notice on calculators. */
+document.documentElement.classList.add('js');
+</script>
+
+</body>
+</html>

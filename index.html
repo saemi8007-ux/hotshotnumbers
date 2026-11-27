@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en" data-ads="off">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HotshotNumbers — Cost Per Mile, Load Profit & Startup Calculators</title>
+<meta name="description" content="Free calculators for hotshot trucking: true cost per mile, load profit, non-CDL vs CDL startup break-even, fuel surcharge, deadhead impact and weekly take-home pay. No login.">
+<link rel="canonical" href="https://saemi8007-ux.github.io/hotshotnumbers/">
+<meta name="robots" content="index, follow">
+<meta name="google-site-verification" content="rcsc1Dm1hxIxEUH7KFApUZJISnd6S4Vw_Q6hxs1cPDo">
+<meta name="theme-color" content="#0e1116">
+<meta property="og:site_name" content="HotshotNumbers">
+<meta property="og:type" content="website">
+<meta property="og:title" content="HotshotNumbers — Cost Per Mile, Load Profit & Startup Calculators">
+<meta property="og:description" content="Free calculators for hotshot trucking: true cost per mile, load profit, non-CDL vs CDL startup break-even, fuel surcharge, deadhead impact and weekly take-home pay. No login.">
+<meta property="og:url" content="https://saemi8007-ux.github.io/hotshotnumbers/">
+<meta property="og:image" content="https://saemi8007-ux.github.io/hotshotnumbers/assets/img/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="HotshotNumbers — Cost Per Mile, Load Profit & Startup Calculators">
+<meta name="twitter:description" content="Free calculators for hotshot trucking: true cost per mile, load profit, non-CDL vs CDL startup break-even, fuel surcharge, deadhead impact and weekly take-home pay. No login.">
+<meta name="twitter:image" content="https://saemi8007-ux.github.io/hotshotnumbers/assets/img/og-card.png">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/css/style.css" as="style">
+<link rel="stylesheet" href="assets/css/style.css">
+<!-- AdSense loader: after approval, set adsense.enabled=true and adsense.client in config.json, then rebuild.
+     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
+<script>
+/* Brand + site settings, generated from config.json at build time. */
+</script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/calc-core.js" defer></script>
+<script src="assets/js/ui.js" defer></script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "HotshotNumbers",
+  "url": "https://saemi8007-ux.github.io/hotshotnumbers/",
+  "description": "Real numbers for hotshot trucking. Free hotshot trucking calculators for cost per mile, load profit, startup break-even, fuel surcharge, deadhead and weekly take-home pay.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "HotshotNumbers",
+    "url": "https://saemi8007-ux.github.io/hotshotnumbers/",
+    "email": "contact@hotshotnumbers.com"
+  }
+}
+</script>
+</head>
+<body class="">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap site-header__inner">
+    <a class="brand" href="index.html" aria-label="HotshotNumbers home">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="32" height="32" role="presentation">
+          <rect x="1" y="1" width="30" height="30" rx="8" fill="#0e1116"/>
+          <path d="M6 20.5h3.2l1.6-6.2h7.4l1.2 4.1h2.1a2.1 2.1 0 0 1 2.1 2.1v1.4h-1.9" fill="none" stroke="#f2a007" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14.2 18.6h4.6" stroke="#f2a007" stroke-width="1.9" stroke-linecap="round"/>
+          <circle cx="11" cy="21.9" r="1.8" fill="#f2a007"/>
+          <circle cx="20.6" cy="21.9" r="1.8" fill="#f2a007"/>
+        </svg>
+      </span>
+      <span class="brand__word">Hotshot<span class="brand__accent">Numbers</span></span>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="nav-toggle__text">Menu</span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <a href="calculators/index.html">Calculators</a>
+      <a href="guides/index.html">Guides</a>
+      <a href="resources/glossary.html">Glossary</a>
+      <a href="about.html">About</a>
+    </nav>
+
+    <a class="btn btn--sm site-header__cta" href="calculators/cost-per-mile.html">Cost per mile</a>
+  </div>
+</header>
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <div>
+        <span class="hero__eyebrow">Built for one-ton hotshot</span>
+        <h1>Know what a load actually pays before you hook up.</h1>
+        <p class="hero__lede">Rate per loaded mile is marketing. Net profit after deadhead, diesel, insurance, the truck payment and factoring is the truth. Four calculators that start from the whole trip, not the posted number.</p>
+        <div class="hero__actions">
+          <a class="btn" href="calculators/cost-per-mile.html">Run the cost per mile calculator</a>
+          <a class="btn btn--ghost" href="calculators/startup-breakeven.html">Compare non-CDL vs CDL</a>
+        </div>
+        <div class="hero__meta">
+          <div><strong>4</strong>calculators, no sign-up</div>
+          <div><strong>2026</strong>rates, diesel and fees</div>
+          <div><strong>5</strong>plain-English guides</div>
+          <div><strong>0</strong>accounts needed, ever</div>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-label="Example load result">
+        <div class="hero-card__label">Example · 450 loaded miles</div>
+        <h2>A $2.30/mi load with 60 deadhead miles</h2>
+        <div class="hero-card__row"><span>Load pay</span><b>$1,035</b></div>
+        <div class="hero-card__row"><span>Total miles</span><b>510</b></div>
+        <div class="hero-card__row"><span>All-in cost per mile</span><b>$1.21</b></div>
+        <div class="hero-card__row"><span>Net profit</span><b>$416</b></div>
+        <div class="hero-card__bar" aria-hidden="true">
+          <span style="width:48%;background:#f2a007"></span>
+          <span style="width:14%;background:#e07b39"></span>
+          <span style="width:33%;background:#6b8f71"></span>
+          <span style="width:5%;background:#5f7d95"></span>
+        </div>
+        <div class="hero-card__legend">
+          <span><i style="background:#f2a007"></i>Fuel 48%</span>
+          <span><i style="background:#e07b39"></i>Wear 14%</span>
+          <span><i style="background:#6b8f71"></i>Fixed 33%</span>
+          <span><i style="background:#5f7d95"></i>Fee 5%</span>
+        </div>
+        <p class="hero-card__note">$5.70 diesel, 9.5 mpg loaded, $2,860 monthly fixed costs at 7,000 miles, 3% factoring. The same load with 200 empty miles nets $273.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Calculators</span>
+          <h2>Start with the number you are trying to protect</h2>
+        </div>
+        <p>Each one runs entirely in your browser. Nothing is sent anywhere, and no account is needed.</p>
+      </div>
+
+      <div class="grid grid--2">
+        <a class="card card--link" href="calculators/cost-per-mile.html">
+          <span class="card__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 17h2l2-7h7l2 5h3v2" stroke-linejoin="round"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>
+          </span>
+          <span class="card__kicker">Most used</span>
+          <h3>Cost per mile &amp; load profit</h3>
+          <p>Enter the offer, your MPG, fixed costs and factoring. Get all-in cost per mile, break-even rate, deadhead cost and net profit for the load.</p>
+          <span class="card__more">Open calculator →</span>
+        </a>
+        <a class="card card--link" href="calculators/startup-breakeven.html">
+          <span class="card__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 20V9m5 11V4m5 16v-7m5 7V7" stroke-linecap="round"/></svg>
+          </span>
+          <span class="card__kicker">Before you buy</span>
+          <h3>Non-CDL vs CDL startup</h3>
+          <p>Compare cash at signing, monthly break-even miles, payback and 36-month cash for both rigs — including CDL school, insurance and reserve.</p>
+          <span class="card__more">Open calculator →</span>
+        </a>
+        <a class="card card--link" href="calculators/fuel-surcharge-deadhead.html">
+          <span class="card__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M6 20V5a1 1 0 0 1 1-1h5a1 1 0 0 1 1 1v15M4 20h12M13 9h3a2 2 0 0 1 2 2v6a1.5 1.5 0 0 0 3 0V9l-2-2" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="card__kicker">Rate check</span>
+          <h3>Fuel surcharge &amp; deadhead</h3>
+          <p>See the exact deadhead distance where a load stops paying, what the surcharge really covers and what a $0.50 diesel move does to net.</p>
+          <span class="card__more">Open calculator →</span>
+        </a>
+        <a class="card card--link" href="calculators/weekly-take-home.html">
+          <span class="card__icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 7h16v10H4z"/><path d="M4 11h16M8 15h4" stroke-linecap="round"/></svg>
+          </span>
+          <span class="card__kicker">Owner-operator</span>
+          <h3>Weekly net take-home</h3>
+          <p>Turn a week of revenue into household money: 25–30% tax set-aside, factoring, fixed costs, savings and your real weekly budget.</p>
+          <span class="card__more">Open calculator →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--paper2">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Benchmarks · 2026-11-27</span>
+          <h2>Numbers behind the calculators</h2>
+        </div>
+        <p>Every default is a published figure or a stated assumption. Change any of them to your own.</p>
+      </div>
+      <div class="bench-grid">
+        <div class="bench">
+          <div class="bench__label">National hotshot rate</div>
+          <div class="bench__value">$2.30<span class="small muted"> / loaded mi</span></div>
+          <div class="bench__note">Lane Cost Index, Oct 2026. Typical non-CDL bands: $1.70–$2.00.</div>
+        </div>
+        <div class="bench">
+          <div class="bench__label">On-highway diesel</div>
+          <div class="bench__value">$5.695<span class="small muted"> / gal</span></div>
+          <div class="bench__note">EIA U.S. average, week of Nov 23, 2026.</div>
+        </div>
+        <div class="bench">
+          <div class="bench__label">New-authority insurance</div>
+          <div class="bench__value">$15k–22k<span class="small muted"> / yr</span></div>
+          <div class="bench__note">Full package, liability + cargo + physical damage.</div>
+        </div>
+        <div class="bench">
+          <div class="bench__label">Factoring</div>
+          <div class="bench__value">3%<span class="small muted"> typical</span></div>
+          <div class="bench__note">Market range 1–5%; solo carriers usually 2–3.5%.</div>
+        </div>
+      </div>
+      <ul class="pill-row">
+        <li class="pill">No login</li>
+        <li class="pill">No data stored</li>
+        <li class="pill">Works on mobile</li>
+        <li class="pill">Shareable links with your numbers</li>
+        <li class="pill">Sources cited on every page</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">How it works</span>
+          <h2>Three inputs, one decision</h2>
+        </div>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Put in the real offer</h3>
+          <p>Gross pay from the rate confirmation, loaded miles, and the actual empty miles to the pickup — not the broker's estimate.</p>
+        </div>
+        <div class="step">
+          <h3>Use your costs, once</h3>
+          <p>Insurance, payments, fuel economy and a maintenance reserve. Enter them once and every load after that takes ten seconds.</p>
+        </div>
+        <div class="step">
+          <h3>Read the break-even line</h3>
+          <p>If the offer is below break-even, the load pays you nothing. If it is above, you know exactly how much of the rate is profit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="kicker">Guides</span>
+          <h2>The rules and costs behind the numbers</h2>
+        </div>
+        <a class="btn btn--ghost btn--sm" href="guides/index.html">All guides</a>
+      </div>
+      <div class="grid grid--3">
+        <a class="card card--link" href="guides/non-cdl-hotshot-weight-eld-rules.html">
+          <h3>Non-CDL weight &amp; ELD rules</h3>
+          <p>The 26,000 lb line, real payload, and when a hotshot needs an ELD — including the 2026 changes.</p>
+          <span class="card__more">Read →</span>
+        </a>
+        <a class="card card--link" href="guides/true-cost-per-mile-dually-gooseneck.html">
+          <h3>True cost per mile</h3>
+          <p>Every line a one-ton dually and gooseneck consumes in 2026, from fuel at $5.70 to the tire reserve nobody budgets.</p>
+          <span class="card__more">Read →</span>
+        </a>
+        <a class="card card--link" href="guides/deadhead-miles-load-rate.html">
+          <h3>Deadhead and load rate</h3>
+          <p>Why a $2.30 load can return $7, and the four rules that keep empty miles from eating the margin.</p>
+          <span class="card__more">Read →</span>
+        </a>
+        <a class="card card--link" href="guides/hotshot-insurance-cost.html">
+          <h3>Hotshot insurance cost</h3>
+          <p>Liability-only to full package, why a new authority pays $15k–$22k, and how to lower it without buying less.</p>
+          <span class="card__more">Read →</span>
+        </a>
+        <a class="card card--link" href="guides/first-load-checklist.html">
+          <h3>First-load checklist</h3>
+          <p>Authority, insurance filing, BOC-3, UCR, IFTA, ELD and broker packets in the order that actually works.</p>
+          <span class="card__more">Read →</span>
+        </a>
+        <a class="card card--link" href="resources/glossary.html">
+          <h3>Hotshot glossary</h3>
+          <p>Deadhead, RPM, GCWR, factoring, FSC, break-even — the terms in plain English, with the number each one drives.</p>
+          <span class="card__more">Open →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="ad-slot ad-slot--in-article" data-ad="in-article" role="complementary" aria-label="Advertisement">
+  <span class="ad-slot__label">Advertisement</span>
+  <!-- Paste the AdSense unit for "in-article" here -->
+</div>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>Price the next load in ten seconds</h2>
+          <p>No sign-up, no email, nothing saved. Just the numbers you already know about your truck.</p>
+        </div>
+        <a class="btn btn--amber" href="calculators/cost-per-mile.html">Open the calculator</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <div class="two-col">
+        <div>
+          <h2>Questions, answered</h2>
+          <div class="faq">
+            <details>
+              <summary>Is HotshotNumbers free?</summary>
+              <p>Yes. Every calculator and guide is free and needs no account. The site is supported by display advertising; the calculators never ask for your name, email or phone number.</p>
+            </details>
+            <details>
+              <summary>Where do the default numbers come from?</summary>
+              <p>Published 2026 data: EIA diesel prices, FMCSA and eCFR rules, UCR fee schedules, and published hotshot rate, insurance and factoring ranges. Each page lists its sources and the date they were checked.</p>
+            </details>
+            <details>
+              <summary>Do you store what I type?</summary>
+              <p>No. Calculations run in your browser. If you press "copy link," your numbers go into the URL so you can reopen them — that is the only place they exist. See the <a href="privacy.html">privacy policy</a>.</p>
+            </details>
+            <details>
+              <summary>Can I use these numbers in a rate quote?</summary>
+              <p>Use them as a planning floor, then confirm with your own settlement history. The outputs are estimates, not a guarantee of cost, tax or insurance pricing.</p>
+            </details>
+          </div>
+        </div>
+        <div>
+          <h2>What this site is, and is not</h2>
+          <p>HotshotNumbers is an independent reference tool for one-ton hotshot operators, new authorities and owner-operators. It is not a carrier, broker, factor, insurer or dispatch service, and it does not sell loads or coverage.</p>
+          <p>The goal is narrow: make the cost side of a load as visible as the rate side, using the regulations and market data that actually set the numbers. If a page is wrong, <a href="contact.html">tell us</a> and we will fix it.</p>
+          <p><a href="about.html">More about the site and its method →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is HotshotNumbers free?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Every calculator and guide is free and needs no account. The site is supported by display advertising and never asks for your name, email or phone number." }
+      },
+      {
+        "@type": "Question",
+        "name": "Where do the default numbers come from?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Published 2026 data: EIA diesel prices, FMCSA and eCFR rules, UCR fee schedules, and published hotshot rate, insurance and factoring ranges. Each page lists its sources and the date they were checked." }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you store what I type?",
+        "acceptedAnswer": { "@type": "Answer", "text": "No. Calculations run in your browser. If you press copy link, your numbers go into the URL so you can reopen them, and that is the only place they exist." }
+      }
+    ]
+  }
+  </script>
+</main>
+<footer class="site-footer">
+  <div class="wrap site-footer__grid">
+    <div class="site-footer__brand">
+      <a class="brand brand--footer" href="index.html">
+        <span class="brand__word">Hotshot<span class="brand__accent">Numbers</span></span>
+      </a>
+      <p>Free calculators and plain-English guides for one-ton hotshot operators, new authorities and owner-operators who want the real number behind a load.</p>
+      <p class="site-footer__contact"><a href="mailto:contact@hotshotnumbers.com">contact@hotshotnumbers.com</a></p>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Calculators</h2>
+      <ul>
+        <li><a href="calculators/cost-per-mile.html">Cost per mile &amp; load profit</a></li>
+        <li><a href="calculators/startup-breakeven.html">Non-CDL vs CDL startup</a></li>
+        <li><a href="calculators/fuel-surcharge-deadhead.html">Fuel surcharge &amp; deadhead</a></li>
+        <li><a href="calculators/weekly-take-home.html">Weekly net take-home</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Guides</h2>
+      <ul>
+        <li><a href="guides/non-cdl-hotshot-weight-eld-rules.html">Weight &amp; ELD rules</a></li>
+        <li><a href="guides/true-cost-per-mile-dually-gooseneck.html">True cost per mile</a></li>
+        <li><a href="guides/deadhead-miles-load-rate.html">Deadhead &amp; load rate</a></li>
+        <li><a href="guides/hotshot-insurance-cost.html">Insurance cost</a></li>
+        <li><a href="guides/first-load-checklist.html">First-load checklist</a></li>
+      </ul>
+    </div>
+
+    <div class="site-footer__col">
+      <h2>Site</h2>
+      <ul>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="terms.html">Terms of use</a></li>
+        <li><a href="sitemap.xml">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="wrap site-footer__legal">
+    <p class="disclaimer"><strong>Estimates, not advice.</strong> HotshotNumbers is an independent reference site. We are not a carrier, broker, factor, insurer or dispatcher. Figures are planning estimates built from published sources and the numbers you enter; your costs, rates and legal obligations can differ. Weight, licensing and hours-of-service rules are set by FMCSA, state agencies and the regulations cited on each page — confirm them for your rig, route and commodity, and talk to a qualified professional before making a legal, tax, insurance or business decision.</p>
+    <p class="copyright">&copy; 2026 HotshotNumbers. Rules and rates reviewed 2026-11-27.</p>
+  </div>
+</footer>
+<script>
+/* Progressive enhancement: mark that JS ran, for the no-JS notice on calculators. */
+document.documentElement.classList.add('js');
+</script>
+
+</body>
+</html>
